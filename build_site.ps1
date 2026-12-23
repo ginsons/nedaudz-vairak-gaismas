@@ -104,6 +104,7 @@ function Ad-Slot([string]$key, [string]$label) {
 function Share-Bar($ui, [string]$fullUrl, [string]$title) {
   $eu = [Uri]::EscapeDataString($fullUrl)
   $et = [Uri]::EscapeDataString($title)
+  $fbScript = if ($pageRel -eq "pieredzes.html" -or $pageRel -eq "kurss.html") { "`n  <script type=`"module`" src=`"${rel}assets/firebase-community.js`"></script>" } else { "" }
   return @"
     <div class="share-bar">
       <span style="font-size:0.82rem;color:var(--text-muted);align-self:center">$(Esc $ui.shareTitle):</span>
@@ -198,6 +199,7 @@ function Page-Shell($d, [string]$lc, [string]$pageRel, [string]$title, [string]$
   $ed = Esc $metaDesc
   $ogImg = "$SITE_URL/assets/og-cover.png"
 
+  $fbScript = if ($pageRel -eq "pieredzes.html" -or $pageRel -eq "kurss.html") { "`n  <script type=`"module`" src=`"${rel}assets/firebase-community.js`"></script>" } else { "" }
   return @"
 <!DOCTYPE html>
 <html lang="$lc" data-theme="dark">
@@ -287,7 +289,7 @@ $body
     </div>
   </div>
   <script src="${rel}assets/site-config.js"></script>
-  <script src="${rel}assets/app.js"></script>
+  <script src="${rel}assets/app.js"></script>$fbScript
 </body>
 </html>
 "@

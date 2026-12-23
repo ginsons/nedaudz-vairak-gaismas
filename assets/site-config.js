@@ -13,5 +13,13 @@ window.NVG_CONFIG = {
     articleTop: "",    // Piemērs: "1234567890" (ja tukšs, izmanto Auto-ads vai responsīvo bloku)
     articleBottom: "", // Piemērs: "2345678901"
     calendarMid: ""    // Piemērs: "3456789012"
+  },
+  firebaseConfig: {
+    apiKey: "AIzaSyCbQi-Xhba-BMHgTcNemyecfaq4TvSzEPQ",
+    authDomain: "nedaudz-vairak-gaismas.firebaseapp.com",
+    projectId: "nedaudz-vairak-gaismas",
+    storageBucket: "nedaudz-vairak-gaismas.firebasestorage.app",
+    messagingSenderId: "791131321665",
+    appId: "1:791131321665:web:1da5a5427db077cbb99dc0"
   }
 };
