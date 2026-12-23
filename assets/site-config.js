@@ -5,7 +5,7 @@
    tikai atļautajās satura lapās (nekad Kursa lapā, Veikalā vai Taimerī).
    ========================================================================== */
 window.NVG_CONFIG = {
-  siteUrl: "https://nedaudzvairakgaismas.lv",
+  siteUrl: "https://god.richwater.lv",
   contactEmail: "redakcija@nedaudzvairakgaismas.lv",
   telegramUrl: "https://t.me/nedaudzvairakgaismas",
   adsenseClientId: "", // Piemērs: "ca-pub-0000000000000000"
