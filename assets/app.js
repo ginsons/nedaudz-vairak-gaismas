@@ -501,7 +501,7 @@
 
       ctx.fillStyle = "#4dff9e";
       ctx.font = "bold 30px Segoe UI, sans-serif";
-      ctx.fillText("god.richwater.lv", 110, 1210);
+      ctx.fillText("fasting.richwater.lv", 110, 1210);
 
       const a = document.createElement("a");
       a.href = canvas.toDataURL("image/png");
@@ -613,11 +613,11 @@
           "VERSION:2.0",
           "PRODID:-//Nedaudz vairak gaismas//Ekadashi//EN",
           "BEGIN:VEVENT",
-          `UID:ekadashi-${ymd}@god.richwater.lv`,
+          `UID:ekadashi-${ymd}@fasting.richwater.lv`,
           `DTSTART;VALUE=DATE:${ymd}`,
           `DTEND;VALUE=DATE:${nextDay}`,
           `SUMMARY:${title}`,
-          "DESCRIPTION:https://god.richwater.lv/ekadasi-kalendars.html",
+          "DESCRIPTION:https://fasting.richwater.lv/ekadasi-kalendars.html",
           "END:VEVENT",
           "END:VCALENDAR"
         ].join("\r\n");

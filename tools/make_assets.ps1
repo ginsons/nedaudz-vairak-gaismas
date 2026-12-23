@@ -114,7 +114,7 @@ function Save-OgCover([string]$outFile) {
   $g.DrawString("9 Sen" + [char]0x0101 + "s gav" + [char]0x0113 + [char]0x0146 + "a trad" + [char]0x012B + "cijas  " + [char]0x2022 + "  8 Gar" + [char]0x012B + "g" + [char]0x0101 + "s prakses  " + [char]0x2022 + "  Ekada" + [char]0x0161 + "i 2027", $fBody, $bWhite, 110, 360)
   $g.DrawString("Ancient Fasting Traditions  " + [char]0x2022 + "  Autophagy Timeline  " + [char]0x2022 + "  Breathwork Timer", $fBody2, $bMuted, 110, 412)
   $g.DrawString("LV  /  EN  /  RU", $fUrl, $bMint, 110, 495)
-  $g.DrawString("god.richwater.lv", $fUrl, $bLime, 845, 495)
+  $g.DrawString("fasting.richwater.lv", $fUrl, $bLime, 815, 495)
 
   $bmp.Save((Join-Path $assets $outFile), [System.Drawing.Imaging.ImageFormat]::Png)
   $g.Dispose(); $bmp.Dispose()

@@ -14,7 +14,7 @@
 $ErrorActionPreference = "Stop"
 $ROOT = Split-Path -Parent $MyInvocation.MyCommand.Path
 $UTF8 = New-Object System.Text.UTF8Encoding($false)
-$SITE_URL = "https://god.richwater.lv"
+$SITE_URL = "https://fasting.richwater.lv"
 $BUILD_DATE = (Get-Date).ToString("yyyy-MM-dd")
 
 . (Join-Path $ROOT "tools\astro.ps1")
