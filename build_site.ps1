@@ -269,7 +269,7 @@ $body
         <a href="$contHref">$(Esc $ui.footer.contact)</a>
         <a href="$privHref#cookies">$(Esc $ui.footer.cookies)</a>
       </div>
-      <small style="color:var(--text-muted)">$(Esc $ui.footer.rights)</small>
+      <small style="color:var(--text-muted)">$(Esc $ui.footer.rights)<br>$(if($lc -eq 'en'){'Influencer'}elseif($lc -eq 'ru'){[string]([char]0x0418+[char]0x043D+[char]0x0444+[char]0x043B+[char]0x044E+[char]0x0435+[char]0x043D+[char]0x0441+[char]0x0435+[char]0x0440)}else{'Influenceris'}): <strong>Gints Damalts</strong> &bull; <a href="mailto:info@clipagentstudio.eu" style="color:var(--accent);text-decoration:none">info@clipagentstudio.eu</a></small>
     </div>
   </footer>
   <div class="modal-backdrop" id="sosModal" role="dialog" aria-modal="true" aria-labelledby="sosModalTitle">
@@ -912,7 +912,7 @@ $pracCards
         <h1>$(Esc $ct.h1)</h1>
         <p class="lead">$(Esc $ct.lead)</p>
         <div class="secret-box">
-          <strong>$(Esc $ct.emailLabel)</strong> <a id="contactEmailLink" href="mailto:redakcija@nedaudzvairakgaismas.lv" style="color:var(--accent)">redakcija@nedaudzvairakgaismas.lv</a><br>
+          <strong>$(Esc $ct.emailLabel)</strong> <a id="contactEmailLink" href="mailto:info@clipagentstudio.eu" style="color:var(--accent)">info@clipagentstudio.eu</a><br>
           <span style="color:var(--text-muted);font-size:0.9rem">$(Esc $ct.hoursLabel)</span>
         </div>
       </article>

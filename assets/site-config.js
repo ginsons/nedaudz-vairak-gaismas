@@ -6,7 +6,7 @@
    ========================================================================== */
 window.NVG_CONFIG = {
   siteUrl: "https://god.richwater.lv",
-  contactEmail: "redakcija@nedaudzvairakgaismas.lv",
+  contactEmail: "info@clipagentstudio.eu",
   telegramUrl: "https://t.me/nedaudzvairakgaismas",
   adsenseClientId: "", // Piemērs: "ca-pub-0000000000000000"
   adsenseSlots: {
