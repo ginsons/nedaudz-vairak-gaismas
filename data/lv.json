@@ -1,0 +1,658 @@
+{
+  "lang": "lv",
+  "ogLocale": "lv_LV",
+  "prefix": "",
+  "brand": "Nedaudz vairāk gaismas",
+  "brandSub": "A Little More Light • Немного больше света",
+  "ui": {
+    "skip": "Pāriet uz galveno saturu",
+    "nav": {
+      "home": "Sākums",
+      "tradicijas": "Tradīcijas",
+      "prakses": "Prakses",
+      "ekadasi": "Ekadaši 2027",
+      "glosarijs": "Glosārijs",
+      "pieredzes": "Pieredzes",
+      "veikals": "Veikals",
+      "kurss": "✦ Kurss"
+    },
+    "footer": {
+      "about": "Par projektu",
+      "privacy": "Privātuma politika",
+      "terms": "Lietošanas noteikumi",
+      "contact": "Kontakti",
+      "cookies": "Sīkdatņu iestatījumi",
+      "rights": "© 2026–2027 Nedaudz vairāk gaismas. Visas tiesības aizsargātas."
+    },
+    "breadcrumbHome": "Sākums",
+    "tocTitle": "Satura rādītājs",
+    "shareTitle": "Dalīties",
+    "copyLink": "🔗 Kopēt saiti",
+    "adLabel": "Reklāma",
+    "disclaimerTitle": "Svarīga ne-medicīniska atruna:",
+    "disclaimerText": "Vietnes „Nedaudz vairāk gaismas” materiāli balstīti pasaules kultūras vēsturē, filozofijā, tradicionālajās garīgajās praksēs un personīgajā pieredzē. Publicētais saturs ir paredzēts vienīgi informatīviem un izglītojošiem nolūkiem un neaizstāj kvalificēta ārsta konsultāciju, diagnozi vai ārstēšanu.",
+    "updatedLabel": "Atjaunināts:",
+    "soonBadge": "Drīzumā",
+    "menuLabel": "Izvēlne",
+    "themeLabel": "Mainīt krāsu režīmu",
+    "langLabel": "Valoda",
+    "closeLabel": "Aizvērt",
+    "mainNavLabel": "Galvenā navigācija",
+    "breadcrumbLabel": "Navigācijas ceļš",
+    "sosBtn": "⚡ SOS: Gribas ēst!",
+    "sosTitle": "⚡ SOS: Izsalkuma viļņa palīdzība",
+    "sosLead": "Izsalkuma hormona (grelīna) vilnis sasniedz maksimumu un dabiski pāriet 15–20 minūtēs. Tu neesi šis impulss — tu esi Neitrālais Vērotājs.",
+    "sosStep1": "Lēnām izdzer glāzi silta ūdens ar šķipsniņu nerafinēta jūras vai Himalaju sāls.",
+    "sosStep2": "Palaid 2 minūšu Kvadrāta elpošanu (4-4-4-4), lai pārslēgtu nervu sistēmu.",
+    "sosStep3": "Klusi pajautā sev: „Kas šobrīd mierīgi vēro šo sajūtu vēderā?”",
+    "sosStartBtn": "▶ Palaist 2 min elpošanu"
+  },
+  "home": {
+    "title": "Gavēnis, autofāgija pa stundām un Ekadaši kalendārs",
+    "metaDesc": "Izpēti 9 pasaules senās gavēņa tradīcijas, autofāgiju un fastingu pa stundām (16h–72h), 8 garīgās prakses ar elpošanas taimeri un Ekadaši kalendāru Latvijā.",
+    "eyebrow": "✦ Senās tradīcijas • Autofāgija • Elpas prakses",
+    "h1Before": "Atrodi ",
+    "h1Accent": "nedaudz vairāk gaismas",
+    "h1After": " iekšējā klusumā un apzinātā gavēnī",
+    "lead": "Kultūrvēsturisks un praktisks zināšanu arhīvs latviešu valodā: 9 pasaules senās gavēņa tradīcijas, autofāgija pa stundām, 8 uzmanības un elpas prakses ar iebūvētu neona taimeri un Ekadaši kalendārs 2026.–2027. gadam.",
+    "cta1": "Izpētīt 9 tradīcijas",
+    "cta2": "▶ Elpošanas taimeris",
+    "timerTitle": "Dzīvais Gavēņa Taimeris",
+    "timerStart": "Sākt",
+    "timerStop": "Apturēt",
+    "timerOpts": [["16", "16 stundas (16:8)"], ["24", "24 stundas (Ūdens gavēnis)"], ["36", "36 stundas (Ekadaši ritms)"], ["72", "72 stundas (Dziļais cikls)"]],
+    "cards": [
+      ["tradIndex", "9 raksti", "9 Senās tradīcijas", "No Vēdiskās Upavāsas un Daoistu Bigu līdz Pitagoram, Tuksneša Tēviem un Esēņiem."],
+      ["prakses", "24 tehnikas", "Garīgās prakses", "Neitrālais Vērotājs, Tummo elpošana, apzinātā sapņošana (Milam), Trataka un Misogi."],
+      ["ekadasi", "2027", "Ekadaši kalendārs", "Precīzas 11. Mēness dienas Latvijā, pilnmēness ritms un iziešanas (Parana) laiki."],
+      ["glosarijs", "20 termini", "Slepenais glosārijs", "Upavāsa, Agni, Autofāgija, Ketonvielas, Rigpa, Njungne, Mauna un citi jēdzieni."]
+    ],
+    "hourlyTitle": "Autofāgija un fastings pa stundām: kas notiek ķermenī un apziņā (12h–72h)",
+    "hourlyLead": "Seno kultūru novērojumi par „iekšējo uguni” (Agni) un prāta dzidrumu mūsdienās precīzi sasaucas ar šūnu bioloģiju un vielmaiņas posmiem ūdens gavēņa laikā:",
+    "hourlyHeaders": ["Laika posms", "Fizioloģiskais process", "Apziņas stāvoklis un ieteicamā prakse"],
+    "hourlyRows": [
+      ["12–14 stundas", "Pazeminās insulīna līmenis, aknu glikogēna rezerves sāk izsīkt, stabilizējas cukura līmenis asinīs.", "Pāriet pēcpusdienas miegainība. Lielisks brīdis vieglai pastaigai svaigā gaisā."],
+      ["16–18 stundas", "Sākas aktīvāka tauku šķelšana (lipolīze) un sākotnējā šūnu pašattīrīšanās jeb autofāgija.", "Parādās pirmais ieraduma grelīna vilnis — izmanto Neitrālā Vērotāja tehniku un siltu ūdeni."],
+      ["24 stundas", "Ūdens gavēnis 24 stundas pilnībā iztukšo aknu glikogēnu; aknas aktīvi sintezē ketonvielas (BHB), pieaug BDNF.", "Jūtama mentālā skaidrība un iekšējs klusums. Ideāls laiks vakara Trataka praksei."],
+      ["36 stundas", "Ekadaši klasiskais cikls (no vakara līdz aiznākamajam rītam): dziļa autofāgija un zarnu trakta epitēlija atpūta.", "Emocionāls līdzsvars, vieglums ķermenī un īpaši spilgti rīta sapņi (Milam)."],
+      ["48–72 stundas", "Autofāgijas maksimums, pazeminās IGF-1, aktivizējas imūnsistēmas šūnu atjaunošanās un dopamīna receptoru jutība.", "Dziļš meditatīvs miers (Hesychia). Nepieciešams miers, Mauna klusums un pārdomāta iziešana (Refeeding)."]
+    ],
+    "refeedTitle": "Droša iziešana no 24h un 3 dienu ūdens gavēņa (Refeeding ceļvedis)",
+    "refeedLead": "Senajās tradīcijās uzsvērts: iziešana no gavēņa ir tikpat svarīga kā pats gavēnis. Pēc 24–72 stundu atturēšanās gremošanas enzīmi mostas pakāpeniski:",
+    "refeedSteps": [
+      ["1. solis (0.–1. stunda)", "Izdzer glāzi silta tīra ūdens vai vāju zāļu uzlējumu; pēc 36–72h cikla — nelielu krūzi silta dārzeņu buljona bez asām garšvielām."],
+      ["2. solis (2.–4. stunda)", "Neliela porcija viegli tvaicētu vai sautētu dārzeņu (ķirbis, cukini, burkāns) ar tējkaroti kvalitatīvas olīveļļas vai gī sviesta."],
+      ["3. solis (Pirmās dienas vakars)", "Mērena, vienkārša maltīte bez rafinēta cukura, ceptiem ēdieniem, smagas gaļas un pārēšanās — ļauj Agni ugunij iedegties vienmērīgi."]
+    ],
+    "electroTitle": "Elektrolītu un ūdens kalkulators",
+    "electroDesc": "Orientējošs ikdienas šķidruma, sāls un magnija aprēķins ūdens gavēņa dienās pēc ķermeņa svara.",
+    "electroLabel": "Ķermeņa svars (kg)",
+    "electroBtn": "Aprēķināt apjomu",
+    "electroInit": "Ievadi savu svaru un nospied „Aprēķināt apjomu”.",
+    "quizTitle": "1 minūtes tests: Kura senā tradīcija ir tavējā?",
+    "quizQ1": "Galvenais šī brīža mērķis",
+    "quizQ1Opts": [["rhythm", "Vieglums un regulārs mēneša ritms"], ["focus", "Asa koncentrācija un prāta skaidrība"], ["energy", "Iekšējā enerģija un ķermeņa siltums"], ["silence", "Dziļš klusums un emocionāls restarts"]],
+    "quizQ2": "Vēlamais gavēņa ilgums",
+    "quizQ2Opts": [["24", "16–24 stundas"], ["36", "36 stundas (Ekadaši ritms)"], ["72", "48–72 stundas"]],
+    "quizBtn": "Uzzināt savu tradīciju",
+    "notesTitle": "Manas personīgās piezīmes un arhīva eksports",
+    "notesPlaceholder": "Pieraksti savas gavēņa sajūtas, rīta sapņus vai elpošanas novērojumus (glabājas lokāli tavā ierīcē)...",
+    "notesExportBtn": "⬇ Eksportēt JSON arhīvu"
+  },
+  "traditionsMeta": {
+    "title": "9 senās gavēņa tradīcijas: vēsture un zinātne",
+    "metaDesc": "Salīdzini 9 pasaules senās gavēņa tradīcijas: Vēdiskā Upavāsa un Ekadaši, Daoistu Bigu, Pitagors, Tibetas Njungne, Tuksneša Tēvi, Sūfisms, Kabala, Hanbleceya un Esēņi.",
+    "eyebrow": "✦ Pasaules kultūras arhīvs",
+    "h1": "9 Pasaules Senās Gavēņa Tradīcijas",
+    "lead": "No Indijas un Ķīnas kalnu klosteriem līdz Senās Grieķijas filozofijas skolām un Nāves jūras tuksnesim — atklāj, kā dažādas civilizācijas izmantoja apzinātu atturēšanos ķermeņa attīrīšanai un apziņas skaidrībai.",
+    "matrixTitle": "Kārtojama tradīciju salīdzināšanas matrica (uzklikšķini uz kolonnas virsraksta)",
+    "matrixHeaders": ["#", "Tradīcija", "Reģions / Laikmets", "Tipiskais ritms", "Galvenais fokuss"],
+    "timelineTitle": "Vēsturiskā laika līnija",
+    "articleLabels": {
+      "backAll": "← Visas 9 tradīcijas",
+      "tradNum": "Tradīcija",
+      "of9": "no 9",
+      "readTime": "Lasīšanas laiks: ~{0} min",
+      "relatedTitle": "Citas senās tradīcijas",
+      "tocOverview": "Vēsturiskais konteksts",
+      "tocSecret": "Slepenās zināšanas",
+      "tocScience": "Mūsdienu zinātne",
+      "tocPractice": "Praktiskā pielietošana",
+      "secretLabel": "◈ Slepenās zināšanas:",
+      "scienceLabel": "Saikne ar mūsdienu zinātni:",
+      "practiceHeading": "Kā šo principu droši pielietot mūsdienās",
+      "relatedPracticeBtn": "Saistītā garīgā prakse →",
+      "nextPractices": "8 Garīgās prakses →"
+    }
+  },
+  "traditions": [
+    {
+      "num": 1,
+      "slug": "vediska-upavasa-ekadasi",
+      "era": "~1500 p.m.ē.",
+      "region": "Senā Indija",
+      "duration": "24–36h (2x mēnesī)",
+      "focus": "Agni uguns & Ekadaši ritms",
+      "relatedPracticeId": "prakse-1",
+      "title": "Vēdiskā un Ājurvēdas tradīcija (Upavāsa un Ekadaši)",
+      "metaDesc": "Uzzini, kas ir Upavāsa un Ekadaši gavēnis Vēdiskajā un Ājurvēdas tradīcijā: Agni iekšējā uguns, Amas attīrīšana un saikne ar šūnu autofāgiju.",
+      "intro": "Indijas senajos tekstos gavēni nesauc par badošanos, bet gan par Upavāsu (upa — tuvu, vāsa — uzturēties), kas burtiski nozīmē „uzturēties tuvu Augstākajam” jeb savai patiesajai būtībai. Ājurvēdā gavēnis pieder pie Langhana (vieglošanas) terapijas, kuras mērķis ir atbrīvot Agni — iekšējo gremošanas un transformācijas uguni. Kad ķermenis nepārstrādā jaunu pārtiku, Agni sāk sadedzināt Amu (uzkrātos vielmaiņas atkritumus, smagumu un mentālo miglu).",
+      "deepDive": "Klasiskajos Ājurvēdas traktātos (Charaka Samhita un Ashtanga Hridaya) uzsvērts, ka gavēnis nekad nedrīkst pārvērsties par vardarbību pret ķermeni: tas jāpielāgo cilvēka konstitūcijai (Vata, Pitta, Kapha) un gadalaikam. Tāpēc regulārais divu nedēļu Ekadaši ritms tika atzīts par universālu zelta vidusceļu — pietiekami ilgu, lai pilnībā atpūtinātu gremošanas sistēmu, bet pietiekami mērenu, lai saglabātu ikdienas darbaspējas un dzīvesspēku (Ojas).",
+      "secret": "Vēdiskā tradīcija īpaši izceļ Ekadaši — 11. dienu pēc pilnmēness un jaunmēness (divreiz mēnesī). Senie skolotāji uzskatīja, ka šajās dienās Mēness gravitācijas un atmosfēras spiediena maiņa pastiprina šķidrumu svārstības organismā un rada nemieru prātā. Atturēšanās no graudiem vai pilnīgs ūdens/sausais gavēnis (Nirjala Ekadaši) šajā dienā līdzsvaro nervu sistēmu un novirza enerģiju no zemākajiem centriem uz augstāko apziņu. Tika mācīts, ka „īstais gavēnis notiek ne tikai vēderā, bet arī sajūtās — kad acis un prāts pārstāj rīt liekus iespaidus”.",
+      "quote": "„Kur beidzas pārēšanās, tur pamostas Agni; kur nomierinās mēle, tur apklust prāts.”",
+      "science": "Periodiska 24–36 stundu atturēšanās no ēdiena divreiz mēnesī mazina sistēmisko iekaisumu, uzlabo insulīna jutību un iedarbina šūnu pašattīrīšanos (autofāgiju), kurā organisms pārstrādā bojātos proteīnus — precīzi tā, kā Ājurvēda apraksta Amas sadedzināšanu.",
+      "practicalSteps": [
+        "Izvēlies abas mēneša Ekadaši dienas kā stabilu, iepriekš zināmu veselības un klusuma enkuru kalendārā.",
+        "Gavēņa laikā dzer siltu ūdeni maziem malkiem — Ājurvēdā silts ūdens uztur Agni un palīdz izvadīt vielmaiņas blakusproduktus.",
+        "Nākamajā rītā (Dvadaši) pārtrauc gavēni mierīgi ar siltu ūdeni un viegli sagremojamu dārzeņu maltīti."
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "daoistu-bigu",
+      "era": "~600 p.m.ē.",
+      "region": "Senā Ķīna",
+      "duration": "3–7+ dienas bez graudiem",
+      "focus": "Cji cirkulācija & ketoze",
+      "relatedPracticeId": "prakse-6",
+      "title": "Daoistu tradīcija (Bigu — „Atturēšanās no graudiem”)",
+      "metaDesc": "Daoistu Bigu gavēņa tradīcija Senajā Ķīnā: atteikšanās no pieciem graudiem, Cji enerģijas cirkulācija, Dantian elpošana un saikne ar ketozi.",
+      "intro": "Senajā Ķīnā daoistu meistari un kalnu vientuļnieki attīstīja vienu no neparastākajām gavēņa mākslām — Bigu (burtiski „izvairīšanās no pieciem graudiem”). Tas nebija piespiedu bads ar ciešanām, bet gan pakāpeniska pāreja uz „iekšējo barošanos” — stāvokli, kurā praktiķis samazināja cieto pārtiku līdz minimumam vai pilnībā atteicās no tās, uzturot vitalitāti ar īpašām elpošanas tehnikām, siekalu rīšanu (Nefrīta šķidruma praksi) un Cji cirkulāciju.",
+      "deepDive": "Vēsturiskajos Mawangdui zīda manuskriptos (2. gs. p.m.ē.) Bigu aprakstīts līdzās Daoyin elpošanas un stiepšanās vingrinājumiem. Daoisti novēroja, ka smaga cietes un graudu pārtika rada straujus enerģijas kāpumus un kritumus, turpretī pāreja uz tīru ūdeni, zāļu tējām un lēnu diafragmālu elpošanu izlīdzina pulsu un ļauj praktizēt meditāciju stundām ilgi bez miegainības.",
+      "secret": "Daoistu alķīmijā tika runāts par San Shi („Trīs tārpiem” jeb trim iekšējiem parazītiem, kas mājo galvā, krūtīs un vēderā). Pēc leģendām tie barojas tieši no graudiem un smagas pārtikas, radot cilvēkā slinkumu, alkatību, slimības un paātrinot novecošanu. Pārtraucot piegādāt graudus un ogļhidrātus, San Shi zaudē spēku, ķermenis kļūst viegls, un prāts atbrīvojas no ilūzijām. Bigu laikā praktiķi mācījās „norīt rīta gaismu un gaisu” — apzināti elpojot un radot iekšēju sāta sajūtu.",
+      "quote": "„Kas ēd graudus, ir gudrs, bet mirstīgs; kas barojas ar Cji, kļūst skaidrs un dzīvo ilgi.”",
+      "science": "Izslēdzot graudus un ogļhidrātus, organisms pāriet uz ketozi — aknas sāk ražot ketonvielas (īpaši beta-hidroksibutirātu), kas smadzenēm ir tīrāka un stabilāka degviela par glikozi. Savukārt „San Shi” ideja pārsteidzoši precīzi sasaucas ar mūsdienu atklājumiem par zarnu mikrobiomu: noteiktas baktērijas un sēnītes burtiski sūta smadzenēm signālus, pieprasot cukuru un ogļhidrātus.",
+      "practicalSteps": [
+        "2–3 dienas pirms ūdens gavēņa izslēdz cukuru, baltos miltus un smagus graudaugus — pāreja uz ketozi notiks bez galvassāpēm.",
+        "Apvieno gavēni ar lēnu vēdera (Dantian) elpošanu un Mikrokosmiskās Orbītas uzmanības loku.",
+        "Izmanto rīta lēnas kustības vai Cjigun pastaigu, lai uzturētu siltu perifēro asinsriti."
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "senas-griekijas-pitagoriesi",
+      "era": "~530 p.m.ē.",
+      "region": "Senā Grieķija",
+      "duration": "24–72h (vēsturiski ilgāk)",
+      "focus": "Intelekts & BDNF skaidrība",
+      "relatedPracticeId": "prakse-7",
+      "title": "Senās Grieķijas filozofija un Pitagoriešu skola",
+      "metaDesc": "Kāpēc Pitagors, Platons un Hipokrāts praktizēja gavēni: intelektuālā skaidrība, atmiņas asums un smadzeņu neirotrofiskā faktora (BDNF) pieaugums.",
+      "intro": "Senajā Grieķijā gavēnis nebija tikai reliģisks rituāls — tas bija intelektuālās un ķermeniskās meistarības instruments. Pitagors, Platons, Sokrāts un Hipokrāts visi praktizēja regulāru atturēšanos no ēdiena. Pirms uzņemšanas slēgtajā Pitagora skolā Krotonā skolniekiem bija jāiziet stingrs sagatavošanās posms, kura kulminācija, pēc vēsturiskām liecībām, bija ilgs gavēņa un klusēšanas periods.",
+      "deepDive": "Hipokrāta medicīnas skola Kosas salā pirmo reizi Rietumu vēsturē formulēja ideju par Physis — organisma iedzimto pašdziedināšanās inteliģenci. Grieķu ārsti ievēroja, ka akūta noguruma vai saaukstēšanās sākumā apetīte pazūd dabiski, jo ķermenis pārvirza visus resursus no gremošanas uz šūnu aizsardzību un atjaunošanos.",
+      "secret": "Pitagors uzskatīja, ka smaga gremošana „noslīcina” smalko uztveri un liedz cilvēkam dzirdēt „sfēru mūziku” — Visuma matemātisko harmoniju. Viņš mācīja, ka gavēņa laikā cilvēka atmiņa, sapņu skaidrība un spēja saprast sarežģītas likumsakarības kļūst krietni asāka. Arī Delfu orākula priesterienes (Pītijas) pirms pareģojumiem vienmēr gavēja un mazgājās aukstā avota ūdenī, lai „iztukšotu sevi” no personīgajām domām.",
+      "quote": "„Ēst slimības laikā nozīmē barot pašu slimību.” (Hipokrāts) / „Es gavēju lielākai fiziskajai un garīgajai efektivitātei.” (Platons)",
+      "science": "Pētījumi apliecina, ka 24–72 stundu gavēnis būtiski paaugstina BDNF (Brain-Derived Neurotrophic Factor) līmeni smadzenēs — tas ir proteīns, kas veicina jaunu neironu savienojumu veidošanos, uzlabo atmiņu un pasargā smadzenes no deģenerācijas.",
+      "practicalSteps": [
+        "Ieplāno 24 stundu ūdens gavēni dienā, kad nepieciešama dziļa radoša domāšana, mācīšanās vai stratēģiska plānošana.",
+        "Aizstāj vakara ziņu lasīšanu ar 10 minūšu Trataka koncentrāciju vai klasiskās filozofijas lasījumu.",
+        "Pieraksti idejas un secinājumus gavēņa 18.–24. stundā, kad uzmanības fokuss sasniedz maksimumu."
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "tibetas-njungne",
+      "era": "10.–11. gs.",
+      "region": "Tibeta / Himalaji",
+      "duration": "36h (2 dienu cikls)",
+      "focus": "Sausais posms & Mauna klusums",
+      "relatedPracticeId": "prakse-4",
+      "title": "Tibetas Budisms un Vadžrajāna (Njungne — Nyung Ne)",
+      "metaDesc": "Tibetas budisma Njungne (Nyung Ne) divu dienu attīrīšanās prakse: līdzjūtības meditācija, Mauna klusēšana un īslaicīga sausā gavēņa fizioloģija.",
+      "intro": "Njungne ir viena no spēcīgākajām un disciplinētākajām attīrīšanās praksēm Tibetas budismā, kas saistīta ar līdzjūtības aspektu (Čenrezigu / Avalokitešvaru). Tā parasti ilgst divas pilnas dienas vienā ciklā: pirmajā dienā drīkst ēst tikai vienu vieglu veģetāru maltīti pusdienlaikā, bet otrajā dienā tiek ievērots pilnīgs sausais gavēnis — bez ēdiena, bez ūdens un pilnīgā klusumā (Mauna) līdz trešās dienas rītausmai.",
+      "deepDive": "Šīs tradīcijas pamatā ir 11. gadsimta indiešu mūķenes Bhikšuni Lakšmi pieredze, kura caur dziļu gavēni, klusumu un meditāciju piedzīvoja pilnīgu iekšēju atjaunošanos. Tibetas klosteros Njungne vienmēr tiek veikta mierīgā, vēsā vidē bez fiziskas pārslodzes, uzsverot, ka klusēšana pasargā ķermeni no mitruma un prānas zuduma.",
+      "secret": "Tibetas jogi māca, ka emocijas, pieķeršanās un senas traumas ir ierakstītas ne tikai prātā, bet arī smalkajos enerģijas kanālos (nadi) un vējos (lung / prāna). Kamēr cilvēks nepārtraukti ēd un runā, enerģija plūst uz āru un uztur virspusēju ego aktivitāti. Njungnes otrajā dienā, kad apstājas gan gremošana, gan runa, enerģija dabiski ieplūst centrālajā kanālā. Tas ļauj ātri atpazīt un izšķīdināt dziļus emocionālos blokus, atstājot viegluma un klusas līdzjūtības sajūtu.",
+      "quote": "„Kad mute apklust un vēders ir tukšs, sirds spogulis pārstāj drebēt.”",
+      "science": "Īslaicīga atturēšanās apvienojumā ar runas un sensorās stimulācijas samazināšanu būtiski pazemina kortizola līmeni, mazina iekaisuma marķierus un pārorientē autonomo nervu sistēmu uz dziļu parasimpātisko atjaunošanos.",
+      "practicalSteps": [
+        "Ja izvēlies izmēģināt klusuma gavēņa dienu, iepriekšējā dienā pilnvērtīgi hidratē ķermeni un pavadi dienu vēsā, mierīgā telpā.",
+        "Apvieno gavēni ar 6–12 stundu Mauna praksi — izslēdz telefonu, nerunā un netērē enerģiju sarakstēm.",
+        "Pie jebkura reiboņa vai diskomforta vienmēr prioritizē veselību un mierīgi padzer tīru ūdeni."
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "kristigie-tuksnesa-tevi",
+      "era": "3.–5. gs.",
+      "region": "Ēģipte, Sīrija, Palestīna",
+      "duration": "Ikdienas 18–24h cikls",
+      "focus": "Hesychia miers & dopamīna balanss",
+      "relatedPracticeId": "prakse-1",
+      "title": "Kristīgie Tuksneša Tēvi un Hesihasms",
+      "metaDesc": "Tuksneša Tēvu un Hesihasma gavēņa mācība: iekšējais klusums (Hesychia), domu vērošana (logismoi) un dopamīna receptoru atjaunošana.",
+      "intro": "3.–5. gadsimtā Ēģiptes, Sīrijas un Palestīnas tuksnešos dzīvoja tūkstošiem vientuļnieku — tā sauktie Tuksneša Tēvi un Mātes (Sv. Antonijs Lielais, Evagrijs Pontietis, Makarijs Ēģiptietis, Amma Sinklētikija). Viņi uztvēra gavēni kā pamata rīku hesihasmā — ceļā uz dziļu iekšēju klusumu (Hesychia) un nepārtrauktu uzmanības modrību (Nepsis). Viņi bieži praktizēja vienu vienkāršu maltīti dienā pēc saulrieta vai vairāku dienu pilnu gavēni.",
+      "deepDive": "Filokālijas tekstos Tuksneša Tēvi izstrādāja pārsteidzoši precīzu uzmanības psiholoģiju, kas par piecpadsmit gadsimtiem apsteidza mūsdienu kognitīvo terapiju. Viņi novēroja, ka nepārtraukta ēšana kalpo kā emocionāls anestētiķis, kas neļauj cilvēkam ieraudzīt savu patieso iekšējo stāvokli.",
+      "secret": "Tuksneša Tēvi atklāja smalku psiholoģisku likumsakarību: galvenā problēma nav pats izsalkums, bet gan logismoi — uzmācīgas domu ķēdes, kas parādās, kad cilvēks pārstāj sevi „iemidzināt” ar ēdienu un izklaidēm. Gavēnis darbojas kā lupas stikls prātam: tas izceļ virspusē apslēptās bailes, aizkaitinājumu un nemieru, lai tos varētu mierīgi ieraudzīt un atlaist. Viņi arī brīdināja pret fanātismu: „Pārspīlēts gavēnis dzemdē lepnību, bet mērens un apzināts gavēnis — pazemību un skaidru prātu.”",
+      "quote": "„Kā lietus nedod ražu, ja tas krīt uz klints, tā garīgā skaidrība neiesakņojas smagā un pārēdušā ķermenī.” (Tuksneša Tēvu izteikumi)",
+      "science": "Regulāra izvairīšanās no nemitīgas uzkošanas un saldumiem atjauno dopamīna receptoru jutību. Cilvēks pārstāj būt atkarīgs no nepārtrauktiem „ātrā prieka” stimuliem un atgūst spēju koncentrēties, just mieru un priecāties par vienkāršām lietām.",
+      "practicalSteps": [
+        "Ievēro „tīrus starplaikus” bez jebkādas uzkošanas un saldinātiem dzērieniem, lai nomierinātu gan insulīnu, gan dopamīna svārstības.",
+        "Kad gavēņa laikā parādās aizkaitinājums, uztver to kā vērtīgu signālu vērošanai, nevis kļūdu.",
+        "Izvairies no sacensības par stundu skaitu — regularitāte un pazemīgs miers sniedz visdziļāko augli."
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "sufisms-saums-halva",
+      "era": "8.–13. gs.",
+      "region": "Tuvie Austrumi / Vidusāzija",
+      "duration": "Saullēkts–saulriets",
+      "focus": "Cirkadiānais ritms & sirds tīrība",
+      "relatedPracticeId": "prakse-5",
+      "title": "Sūfisms un Islāma ezoteriskais gavēnis (Saums un Halva)",
+      "metaDesc": "Sūfisma triju līmeņu gavēņa filozofija (Imams al-Gazali un Rumi): Saums, Halva retrīts, ego (Nafs) līdzsvarošana un cirkadiānie diennakts ritmi.",
+      "intro": "Islāmā Ramadāna gavēnis (Saum) ir viens no pieciem pīlāriem — atturēšanās no ēdiena, dzēriena un kaislībām no rītausmas līdz saulrietam. Taču islāma mistiskajā virzienā — sūfismā (piemēram, Imams al-Gazali un Dželāledīns Rumi) — gavēni iedala trīs līmeņos: parastais gavēnis (vēdera gavēnis), īpašais gavēnis (acu, ausu, mēles un rīcības gavēnis) un visaugstākais jeb sirds gavēnis (atturēšanās no jebkādām alkatīgām vai uz ego vērstām domām).",
+      "deepDive": "Al-Gazali savā slavenajā darbā „Reliģijas zinātņu atdzimšana” norādīja, ka gavēnis, kurā cilvēks neēd līdz saulrietam, bet visu dienu strīdas vai vakarā pārēdas trīskārši, zaudē savu garīgo jēgu. Sūfiju poēzijā tukšums nekad nav trūkums — tas ir muzikāla instrumenta rezonanses telpa.",
+      "secret": "Sūfiju ordeņos pastāvēja dziļāka iniciācijas prakse Halva (Khalwa) jeb Čilla (Chilla) — 40 dienu vientulība klusā telpā ar ārkārtīgi minimālu, vienkāršu uzturu. Tās mērķis bija „pieradināt Nafs” — cilvēka zemāko, nemierīgo ego, kuru sūfiji salīdzināja ar nevaldāmu zirgu. Kamēr Nafs ir pārbarots, tas diktē cilvēkam bailes, dusmas un steigu; kad Nafs tiek padarīts viegls ar gavēni, par saimnieku kļūst Qalb (tīrā sirds jeb intuitīvā apziņa).",
+      "quote": "„Gavēnis ir slēptais ceļš — kad tavs vēders ir tukšs, tu kļūsti par flautu, caur kuru var skanēt dzīvā mūzika. Ja flauta ir piebāzta pilna, no tās neiznāk neviena skaņa.” (Dželāledīns Rumi)",
+      "science": "Dienas gavēnis saskaņā ar saules gaismas ciklu sinhronizē perifēros cirkadiānos (diennakts) pulksteņus aknās un zarnās, samazina oksidatīvo stresu un sakārto grelīna (izsalkuma) un leptīna (sāta) hormonu ritmu.",
+      "practicalSteps": [
+        "Praktizē „trīskāršo gavēni”: gavēņa dienā apzināti atturies arī no kritizēšanas, strīdiem un informācijas trokšņa.",
+        "Saskaņo ēšanas logu ar dienasgaismu — neēd smagu pārtiku vēlās nakts stundās.",
+        "Vakarā izmanto maigu skaņas un elpas praksi (piemēram, Nada Jogas dūkoņu), lai ieietu dziļā atjaunojošā miegā."
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "judaisms-kabala-taanit",
+      "era": "~1000 p.m.ē. – 16. gs.",
+      "region": "Levante / Safeda",
+      "duration": "25 stundas",
+      "focus": "Trauka attīrīšana & Ta'anit Dibur",
+      "relatedPracticeId": "prakse-4",
+      "title": "Jūdaisma un Kabalas tradīcija (Ta'anit)",
+      "metaDesc": "Ta'anit un Ta'anit Dibur (runas gavēnis) Jūdaisma un Kabalas tradīcijā: trauka (Kli) un gaismas (Or) līdzsvars un 25 stundu pilnīgs restarts.",
+      "intro": "Ebreju tradīcijā gavēnis (Ta'anit) ir gan kolektīvas atjaunošanās un iekšējas pārskatīšanas diena (piemēram, Jom Kipurs — 25 stundu pilnīgs gavēnis no saulrieta līdz nākamās dienas tumsai), gan personīgas garīgās tīrīšanās metode. Kabalas mācībā fiziskā pasaule un ķermenis tiek uzskatīts par „trauku” (Kli), bet garīgā apziņa — par „gaismu” (Or). Lai trauks spētu uzņemt jaunu, smalkāku gaismu, tam laiku pa laikam ir jāatbrīvojas no liekā.",
+      "deepDive": "16. gadsimta Safedas kabalisti (tostarp Īzaks Lurija un viņa skolnieki) uzsvēra, ka gavēnis nav sevis sodīšana, bet gan apzināta enerģijas pārvirzīšana. Sākot gavēni vakarā pirms saulrieta un noslēdzot nākamajā vakarā, cilvēks izdzīvo pilnu diennakts ciklu — gan nakts miegu, gan aktīvo dienu — brīvībā no ēdiena gatavošanas un patērēšanas rūpēm.",
+      "secret": "Kabalisti praktizēja arī mazāk zināmu metodi — Ta'anit Dibur jeb runas gavēni (klusēšanu vienu vai vairākas dienas, bieži apvienojot ar uztura gavēni). Tika mācīts, ka tukša pļāpāšana un citu tiesāšana izšķiež tikpat daudz dzīvības enerģijas kā smaga pārēšanās. Pilns 25 stundu gavēnis tika salīdzināts ar „eņģeļu stāvokli”: uz vienu diennakti cilvēks paceļas pāri automātiskajām ķermeņa prasībām un piedzīvo tīru klātbūtni.",
+      "quote": "„Pirms ielej jaunu vīnu, iztukšo un izskalo trauku; tikai brīvā telpā dzimst jauna gaisma.”",
+      "science": "Regulāra 24–25 stundu atturēšanās no pārtikas dod pilnvērtīgu atpūtu aizkuņģa dziedzerim, aknām un zarnu trakta gļotādai, stimulējot zarnu cilmes šūnu reģenerācijas spēju.",
+      "practicalSteps": [
+        "Izmēģini „no saulrieta līdz saulrietam” 24 stundu formātu — tas ir psiholoģiski daudz vieglāks nekā gavēt no rīta līdz nākamajam rītam.",
+        "Pievieno Ta'anit Dibur elementu: velti vismaz pusi dienas apzinātam klusumam un iekšējai pateicībai.",
+        "Pirms 24–25h cikla apēd mierīgu, ar šķiedrvielām un ūdeni bagātu vakariņu maltīti bez pārsālītiem produktiem."
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "ziemelamerikas-viziju-meklejumi",
+      "era": "Senā tradīcija",
+      "region": "Ziemeļamerika",
+      "duration": "48–72+ stundas dabā",
+      "focus": "Saskare ar dabu & HGH atjaunošanās",
+      "relatedPracticeId": "prakse-8",
+      "title": "Ziemeļamerikas pamatiedzīvotāju Vīziju meklējumi (Hanbleceya)",
+      "metaDesc": "Hanbleceya (Vision Quest) Ziemeļamerikas pamatiedzīvotāju tradīcijā: gavēnis dabā, dzīvie sapņi, pirts rituāls un 72 stundu imūnās sistēmas restarts.",
+      "intro": "Lakotu un citu Ziemeļamerikas pamatiedzīvotāju kultūrās viens no svētākajiem dzīves pārejas rituāliem bija Hanbleceya („Sauciens pēc vīzijas”). Cilvēks svarīgos dzīves pagrieziena punktos pēc rūpīgas sagatavošanās ar kopienas vecajiem devās uz vientuļu dabas vietu uz vairākām dienām, pavadot laiku pilnīgā klātbūtnē ar vēju, nakts zvaigznēm, sauli un zemi.",
+      "deepDive": "Tradicionāli Hanbleceya nekad nenotika izolēti vai impulsīvi: pirms un pēc tās notika Inipi (attīrošās tvaika pirts) ceremonija un saruna ar pieredzējušu ceļvedi. Dabas klusums bez pilsētas trokšņa un mākslīgā apgaismojuma ļāva nervu sistēmai pilnībā sinhronizēties ar dabiskajiem zemes ritmiem.",
+      "secret": "Tradicionālajā izpratnē 3 dienu gavēnis dabā nojauc parasto „ikdienas aizsardzības čaulu”. Pirmajā dienā prāts cīnās ar garlaicību un nemieru; otrajā dienā tas nogurst no paša iekšējā dialoga; trešajā dienā iestājas neparasta maņu dzidrība, kurā cilvēks pamana smalkas nianses dabā, sapņos un skaidri ierauga savas dzīves prioritātes. Pēc atgriešanās pirmais vienmēr bija tīrs ūdens un viegls buljons vai ogu uzlējums.",
+      "quote": "„Tikai tad, kad tev vairs nav nekā lieka rokās un vēderā, zeme un debesis var tev parādīt tavu patieso ceļu.”",
+      "science": "72 stundu ūdens gavēnis aktivizē dziļus šūnu aizsardzības un atjaunošanās mehānismus — paaugstinās noradrenalīns (asa modrība), pieaug augšanas hormona (HGH) sekrēcija muskuļu aizsardzībai un sākas leikocītu un imūnsistēmas šūnu atjaunošanās (prof. Valtera Longo pētījumi).",
+      "practicalSteps": [
+        "Pavadi gavēņa dienu pie dabas — mežā, pie jūras vai lauku klusumā, bez austiņām un ekrāniem.",
+        "Ilgākus ūdens gavēņa ciklus (48–72h) veic tikai ar pienācīgu ūdens un elektrolītu uzņemšanu un brīvā nedēļas nogalē.",
+        "Noslēdz ciklu ar pakāpenisku 24 stundu Refeeding plānu, sākot ar siltu buljonu."
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "senas-egiptes-eseni",
+      "era": "~500 p.m.ē. – 1. gs.",
+      "region": "Ēģipte / Nāves jūra",
+      "duration": "3 dienas mēnesī",
+      "focus": "Mēneša profilakse & autofāgijas pīķis",
+      "relatedPracticeId": "prakse-2",
+      "title": "Senās Ēģiptes un Esēņu (Nāves jūras) tradīcija",
+      "metaDesc": "Senās Ēģiptes ikmēneša 3 dienu attīrīšanās tradīcija (Hērodots) un Nāves jūras Esēņu kopienas gavēņa prakse šūnu vielmaiņas restartam.",
+      "intro": "Jau grieķu vēsturnieks Hērodots 5. gadsimtā p.m.ē. rakstīja, ka ēģiptieši ir vieni no veselīgākajiem cilvēkiem antīkajā pasaulē, jo trīs dienas katru mēnesi apzināti attīrās un atturas no smagas pārtikas, uzskatot, ka lielākā daļa kaišu rodas tieši no pārpalikumiem uzturā. Līdzīgu disciplīnu vēlāk kopa Esēņu kopiena pie Nāves jūras, uztverot tīru ūdeni, saules gaismu un elpu kā dzīvības pamatelementus.",
+      "deepDive": "Arheoloģiskās liecības un antīkie autori (Filons Aleksandrietis un Jozefs Flāvijs) apraksta Esēņus kā izcili ilgdzīvojošu kopienu, kuras ikdiena balstījās stingrā mērenībā, agrā rīta klusumā, auksta ūdens apmazgāšanās rituālos un vienkāršā, dabiskā pārtikā bez pārēšanās.",
+      "secret": "Ēģiptes tempļu skolotāji pirms svarīgām studijām un iniciācijām pakāpeniski izslēdza smagu pārtiku, paliekot pie tīra ūdens, dārzeņiem un klusuma. Viņi mācīja, ka cilvēka fiziskais ķermenis ir „gaismas templis”, kuru pārmērīga kāre padara smagu un necaurspīdīgu. Esēņi savukārt uzsvēra vienkāršu dabas likumu: kad organisms ir noslogots, pārtrauc dot tam jaunu darbu un ļauj iekšējai dzīvības gudrībai iztīrīt māju.",
+      "quote": "„Cilvēks dzīvo no vienas ceturtdaļas tā, ko apēd; no pārējām trim ceturtdaļām dzīvo viņa ārsti.” (Senās Ēģiptes aforisms)",
+      "science": "Regulāri, mierīgi attīrīšanās cikli reizi mēnesī vai ceturksnī apvieno dziļās autofāgijas aktivāciju ar pilnu aknu glikogēna iztīrīšanu, zemāku triglicerīdu līmeni un šūnu mitohondriju efektivitātes atjaunošanu.",
+      "practicalSteps": [
+        "Ievies „ceturtdaļas principu” arī ikdienā: beidz maltīti brīdī, kad jūti ~80% sātu, nevis smagumu.",
+        "Reizi mēnesī vai sezonas maiņā ieplāno 24–36h (vai pieredzējušiem — 3 dienu) ūdens un atpūtas ciklu.",
+        "Sāc rītu ar auksta ūdens atsvaidzinājumu un 5 minūšu mierīgu elpošanu pie atvērta loga."
+      ]
+    }
+  ],
+  "practicesMeta": {
+    "title": "8 garīgās prakses un elpošanas taimeris (Tummo, 4-7-8)",
+    "metaDesc": "Praktizē 8 senās garīgās prakses un 24 tehnikas: Neitrālais Vērotājs, Tummo elpošana latviski, apzinātā sapņošana (Milam), Mauna, Nada Joga, Trataka un Misogi.",
+    "eyebrow": "✦ 8 prakses • 24 soli-pa-solim tehnikas",
+    "h1": "Garīgās Prakses & Elpošanas Taimeris",
+    "lead": "Gavēnis atbrīvo milzīgu enerģijas daudzumu, ko ķermenis ikdienā tērē gremošanai. Šīs 8 laika pārbaudītās prakses palīdz brīvo enerģiju novirzīt mierā, siltumā un skaidrā apziņā.",
+    "timerHeading": "Iebūvētais Neona Elpošanas & Meditācijas Taimeris",
+    "timerModes": [
+      ["box", "Kvadrāta elpošana (Box 4-4-4-4) — stresa mazināšanai"],
+      ["p478", "Pranayama (4-7-8) — vakara mieram un miegam"],
+      ["nadi", "Nadi nomierināšana (4-8-8) — dziļam līdzsvaram"],
+      ["tummo", "Mērenais Tummo ritms — iekšējam siltumam"],
+      ["free", "Brīvais meditācijas / Trataka ritms (6s / 6s)"]
+    ],
+    "startBtn": "▶ Sākt",
+    "stopBtn": "■ Apturēt",
+    "launchBtn": "▶ Palaist taimerī",
+    "practiceBadge": "Prakse",
+    "secretLabel": "◈ Slepenās zināšanas:",
+    "techHeading": "3 soli-pa-solim tehnikas:",
+    "synergyLabel": "🔥 Sinerģija ar gavēni:"
+  },
+  "practices": [
+    {
+      "num": 1,
+      "id": "prakse-1",
+      "mode": "free",
+      "title": "Neitrālais Vērotājs (Advaita / Dzogčens)",
+      "intro": "Prasme neidentificēties ar savām domām, emocijām un ķermeņa impulsiem, bet palikt tīrā, mierīgā apziņā (Rigpa vai Sakshi), kas visu vienkārši vēro.",
+      "secret": "Advaitā un Dzogčenā māca, ka domas nav tavs ienaidnieks — problēma ir tikai „salipšana” ar tām. Doma par ēdienu, bailes vai aizkaitinājums ir kā mākonis, kas peld pāri skaidrām debesīm. Tu neesi mākonis; tu esi debesis. Jo mazāk tu cīnies ar mākoņiem, jo ātrāk tie paši izgaist.",
+      "techs": [
+        ["„Kas šobrīd vēro?” (Atma-Vičāra)", "Apsēdies taisni, aizver acis. Kad parādās jebkura doma, nereaģē uz to, bet klusi pajautā: „Kam šī doma parādījās? Kas to šobrīd redz?” Atgriez uzmanību uz pašu kluso vērotāju 5–10 minūtes."],
+        ["Impulsu marķēšana bez vērtējuma", "Vēro ķermeni kā zinātnieks no malas. Kad parādās izsalkuma vilnis vai nemiers, nosauc to vienā vārdā — „sajūta vēderā”, „doma”, „skaņa” — bez „labi” vai „slikti”. Vēro, kā sajūta pāriet 60–90 sekundēs."],
+        ["Atvērtā skatiena prakse (Dzogčena Trekčo)", "Skaties sev priekšā bez fokusēšanās uz konkrētu priekšmetu, it kā vērotu plašas debesis. Atlaid acis, žokli un plecus. Ļauj skaņām un domām nākt un iet bez aizturēšanas."]
+      ],
+      "synergy": "Gavēņa 16.–24. stundā Neitrālais Vērotājs ir visjaudīgākais rīks pret izsalkuma viļņiem. Kad saproti, ka „es gribu ēst” ir tikai īslaicīgs ķīmisks signāls (grelīns), izsalkums zaudē varu pār tevi."
+    },
+    {
+      "num": 2,
+      "id": "prakse-2",
+      "mode": "tummo",
+      "title": "Elpas Alķīmija & Tummo elpošana",
+      "intro": "Elpa ir vienīgā autonomās nervu sistēmas funkcija, kuru varam vadīt apzināti. Mainot elpas ritmu, mēs tieši pārslēdzam smadzeņu viļņus, stresa fonu un iekšējo siltumu.",
+      "secret": "Tibetas jogā Tummo („Iekšējā uguns”) un indiešu pranajamā elpa tiek uztverta kā tiešs instruments iekšējās enerģijas (Prāna) virzīšanai. Tummo meistari uzturēja siltu ķermeņa temperatūru augstkalnu alās, apvienojot ritmisku elpošanu, maigu elpas aizturi (Kumbhaka) un spilgtu liesmas vizualizāciju 4 pirkstus zem nabas.",
+      "techs": [
+        ["Kvadrāta elpošana (Box Breathing 4-4-4-4)", "Ieelpo 4 sekundes, aizturi elpu 4 sekundes, izelpo 4 sekundes, pauze tukšām plaušām 4 sekundes. Atkārto 10 ciklus. Zibenīgi nomierina stresu un izlīdzina pulsu."],
+        ["Dziļā nervu nomierināšana (Pranayama 4-7-8 / Nadi 4-8-8)", "Ieelpo caur degunu 4 sekundes, aizturi 7–8 sekundes, lēni un klusi izelpo 8 sekundes. Aktivizē klejotājnervu (Nervus vagus) un noņem vakara saspringumu."],
+        ["Iekšējās uguns cikls (Mērenais Tummo)", "Veic 20–25 dziļas, ritmiskas ieelpas vēderā ar brīvu izelpu. Pēc pēdējās ieelpas komfortabli aizturi elpu 20–35 sekundes, fokusējoties uz siltu gaismu vēdera centrā zem nabas, tad mierīgi izelpo. (Veic tikai sēdus drošā vietā, nekad ūdenī vai pie stūres.)"]
+      ],
+      "synergy": "Gavēņa laikā bieži sāk salt plaukstas un pēdas. 3–5 minūtes ritmiskas elpošanas ātri sasilda ķermeni, bagātina audus ar skābekli un noņem izsalkuma spriedzi."
+    },
+    {
+      "num": 3,
+      "id": "prakse-3",
+      "mode": "free",
+      "title": "Apzinātā Sapņošana (Milam sapņu joga)",
+      "intro": "Tibetas tradīcijā sapņu jogu sauc par Milam — prasmi pamosties paša sapņa iekšienē, saglabājot skaidru apziņu laikā, kad fiziskais ķermenis atpūšas.",
+      "secret": "Senie skolotāji uzskatīja, ka cilvēks pavada trešdaļu mūža miegā, un spēja saglabāt skaidru klātbūtni sapnī atver dziļu pašizpētes telpu. Sapņu jogā jautā: „Ja nespēj pamanīt sapņa dabu naktī, kā pamanīsi paša prāta automātiskās projekcijas dienā?”",
+      "techs": [
+        ["Dienas realitātes pārbaude (Sapņa sēkla)", "5–8 reizes dienā apstājies uz 10 sekundēm, paskaties uz savām plaukstām vai uzrakstu apkārt un apzināti pajautā: „Vai es šobrīd nesapņoju?”"],
+        ["Rīta sapņu fiksēšana bez kustības", "Tiklīdz no rīta pamosties, uzreiz neatver acis un neņem rokās telefonu. 60 sekundes atceries pēdējos tēlus un sajūtas, tad pieraksti 3–5 atslēgvārdus piezīmēs."],
+        ["Aizmigšana ar skaidru nodomu (MILD / WBTB)", "Pirms iemigšanas pilnībā atslābini ķermeni un mierīgi noformulē nodomu: „Šonakt, redzot sapni, es atcerēšos, ka sapņoju”, paturot uzmanību rīkles vai uzacu centrā."]
+      ],
+      "synergy": "24–48 stundu gavēņa naktīs organisms netērē resursus smagai nakts gremošanai, tāpēc REM sapņu fāzes kļūst neparasti dzidras, strukturētas un viegli atceramas."
+    },
+    {
+      "num": 4,
+      "id": "prakse-4",
+      "mode": "free",
+      "title": "Klusuma & Tumsas Retrīts (Mauna / Yangti)",
+      "intro": "Mauna (apzināta klusēšana) un Yangti (atpūta pilnīgā tumsā) ir maņu un informācijas gavēnis, kas atjauno pārslogotu nervu sistēmu.",
+      "secret": "Tibetas Dzogčenā tumsas praksi (Yangti) uzskatīja par metodi iekšējā miera un gaismas uztverei. Kad acīm uz laiku tiek pilnībā noņemts ārējais ekrānu un spuldžu kairinājums, normalizējas melatonīna izdale un uzmanība dabiski vēršas uz iekšu.",
+      "techs": [
+        ["Pusdienas Mauna (Runas un ekrānu gavēnis)", "Izvēlies 6–12 stundas brīvdienā, kurās nerunā, nelasi ziņas un nelieto sociālos tīklus. Vēro, kā pēc 2–3 stundām prāta steiga nomainās ar mieru."],
+        ["Vakara tumsas stunda (Mini-Yangti)", "60 minūtes pirms miega izslēdz visas lampas un ekrānus (vai uzliec mīkstu gaismu necaurlaidīgu acu masku). Sēdi mierā un klausies elpā."],
+        ["Trīskāršais klusums (Ķermenis — Runa — Prāts)", "Apsēdies nekustīgi uz 15 minūtēm (ķermeņa klusums), aizstāj iekšējo monologu ar elpas sajūtu (runas klusums) un atlaid vēlmi plānot (prāta klusums)."]
+      ],
+      "synergy": "Uztura gavēnis kopā ar digitālo un runas klusumu sniedz dubultu atjaunošanos: visvieglākās 24–36h gavēņa dienas ir tās, kurās netiek tērēta enerģija tukšām sarunām un ziņu lentēm."
+    },
+    {
+      "num": 5,
+      "id": "prakse-5",
+      "mode": "nadi",
+      "title": "Skaņas & Vibrāciju Prakses (Nada Joga)",
+      "intro": "Nada Joga ir senā iekšējās skaņas un rezonanses prakse — balss vibrācijas un dziļas klausīšanās izmantošana nervu sistēmas harmonizēšanai.",
+      "secret": "Nada Jogā izšķir Ahata (ārējo, radīto skaņu) un Anahata (iekšējo klusuma vibrāciju). Zemas frekvences dūkoņa ar paša balsi rada maigu akustisku mikromasāžu krūšu kurvī, deguna blakusdobumos un galvaskausā, ātri mazinot muskuļu spriedzi.",
+      "techs": [
+        ["Bhramari („Bites dūkoņa”)", "Aizver acis, maigi aizsedz ausis, dziļi ieelpo caur degunu un garā, vienmērīgā izelpā radi zemu „Mmmmmm...” dūkoņu. Atkārto 7–10 reizes."],
+        ["Trīs centru rezonanse (A — U — M)", "Vienā garā izelpā ļauj skaņai vibrēt trīs līmeņos: „AAA” (vēderā), „UUU” (krūtīs), „MMM” (pierē), pēc tam 10 sekundes klausies klusumā."],
+        ["Klusuma klausīšanās (Anahata)", "Klusā telpā velti 10 minūtes uzmanīgai klusuma klausīšanai, nenovērtējot un neanalizējot apkārtējās smalkās skaņas."]
+      ],
+      "synergy": "Pētījumi rāda, ka Bhramari dūkoņa līdz pat 15 reizēm palielina endogēnā slāpekļa oksīda (NO) izdalīšanos deguna dobumos, paplašinot asinsvadus un palīdzot mazināt gavēņa sākuma spriedzi galvā."
+    },
+    {
+      "num": 6,
+      "id": "prakse-6",
+      "mode": "p478",
+      "title": "Daoistu Mikrokosmiskā Orbīta",
+      "intro": "Klasiska daoistu iekšējās alķīmijas (Neidan) uzmanības un elpas prakse vienmērīgam enerģijas sadalījumam visā ķermenī.",
+      "secret": "Daoistu praksē galvenais smaguma un enerģijas centrs ir Apakšējais Dantian (vēdera lejasdaļā zem nabas). Maigi piespiežot mēles galiņu pie augšējām aukslējām un vadot uzmanību ar elpu pa mugurkaulu augšup un pa priekšpusi lejup, prāts un ķermenis sazemējas.",
+      "techs": [
+        ["Dantian sasildīšana", "Uzliec abas plaukstas uz vēdera zem nabas. Elpo lēni diafragmā 5 minūtes, sajūtot fizisku siltumu un mieru zem plaukstām."],
+        ["Mēles tilts un uzmanības loks", "Piespied mēles galiņu pie aukslējām aiz zobiem. Lēnā ieelpā ved uzmanību no asteskaula augšup pa muguru līdz galvas virsai; lēnā izelpā — lejup uz vēderu (9–18 cikli)."],
+        ["Iekšējais smaids orgāniem", "Noslēgumā velti siltu, pateicīgu uzmanību sirdij, plaušām, aknām, nierēm un gremošanas traktam, atslābinot iekšējo spriedzi."]
+      ],
+      "synergy": "Daoisti Bigu gavēni vienmēr apvienoja ar Mikrokosmisko Orbītu — tā noņem nemieru krūtīs un pārvērš gavēņa vieglumu stabilā, siltā tonusā."
+    },
+    {
+      "num": 7,
+      "id": "prakse-7",
+      "mode": "box",
+      "title": "Trataka (Sveces liesmas koncentrācija)",
+      "intro": "Trataka (sanskritā „nekustīgs skatiens”) ir klasiska Hatha jogas uzmanības un redzes attīrīšanās metode, fokusējot skatienu uz sveces liesmu.",
+      "secret": "Hatha Yoga Pradipika norāda, ka acu mikrokustības ir tieši saistītas ar iekšējo domu plūsmu. Kad skatiens 1–3 minūtes mierīgi apstājas uz dzīvas liesmas, haotiskā domu lēkāšana pierimst dabiski, bet pēc acu aizvēršanas tiek vērots spožais pēctēls (Antar Trataka).",
+      "techs": [
+        ["Ārējā Trataka (Bahir Trataka)", "Novieto bišu vaska sveci acu augstumā 60–90 cm attālumā tumšā telpā bez caurvēja. Mierīgi skaties uz liesmu 1–2 minūtes bez sasprindzinājuma, līdz acis viegli mitrinās."],
+        ["Iekšējā Trataka (Antar Trataka)", "Aizver acis un ar iekšējo skatienu vēro silto gaismas nospiedumu starp uzacīm, līdz tas lēnām izdziest. Atkārto 2–3 ciklus."],
+        ["Plaukstu siltums (Palming)", "Saberzē plaukstas līdz siltumam un maigi uzliec pār aizvērtām acīm uz 60 sekundēm, pilnībā atslābinot redzes nervu."]
+      ],
+      "synergy": "10 minūtes Tratakas vakarā ideāli aizstāj spilgtu telefonu pirms miega, nomierina prātu gavēņa vakarā un stiprina gribasspēku."
+    },
+    {
+      "num": 8,
+      "id": "prakse-8",
+      "mode": "box",
+      "title": "Aukstuma & Elementu Prakse (Misogi)",
+      "intro": "Japāņu šintoismā Misogi un Baltijas/ziemeļu tradīcijās rīta rasa un vēss ūdens ir tūlītējs klātbūtnes un gribas rūdīšanas rituāls.",
+      "secret": "Misogi atslēga nav salšana, bet gan pirmo 15 sekunžu aukstuma refleksa pārvaldīšana ar lēnu, mierīgu izelpu. Ja šajā brīdī nesasprindzini plecus un izelpo lēni, nervu sistēma iemācās saglabāt mieru jebkurā stresā.",
+      "techs": [
+        ["30 sekunžu rīta kontrastduša", "Noslēdz siltu rīta dušu ar 30–45 sekundēm vēsa ūdens, fokusējoties vienīgi uz garu, mierīgu izelpu."],
+        ["Sejas niršanas reflekss", "Atsvaidzini vai iegremdē seju vēsā ūdenī uz 10–15 sekundēm — tas dabiski stimulē klejotājnervu un acumirklī atjauno modrību."],
+        ["Rīta sazemēšanās basām kājām", "Vasarā un rudenī pavadi 3–5 minūtes basām kājām rasā vai svaigā gaisā uz balkona, apvienojot ar 10 dziļām elpām."]
+      ],
+      "synergy": "Īslaicīgs, mērens vēsums un mērens gavēnis abi darbojas caur hormēzes principu — tie modina brūnos taukaudus un dabiski ceļ rīta enerģiju bez kofeīna."
+    }
+  ],
+  "ekadasi": {
+    "title": "Ekadaši kalendārs 2027 Latvijā — datumi un Mēness fāzes",
+    "metaDesc": "Pilns Ekadaši kalendārs 2026. un 2027. gadam Latvijā: precīzas 11. Mēness dienas (Šukla un Krišna Ekadaši), nozīme, sagatavošanās un pareiza iziešana (Parana).",
+    "eyebrow": "✦ Ekadaši kalendārs 2026–2027 Latvijā",
+    "h1": "Ekadaši Kalendārs un Mēness Fāzes",
+    "lead": "Ekadaši (sanskritā „vienpadsmitais”) ir 11. Mēness diena pēc jaunmēness (Šukla Ekadaši — augošā Mēnesī) un pēc pilnmēness (Krišna Ekadaši — dilstošā Mēnesī). Šīs divas dienas mēnesī jau tūkstošiem gadu izmanto 24–36 stundu attīrīšanās gavēnim, klusumam un iekšējam līdzsvaram.",
+    "nextLabel": "Nākamais Ekadaši:",
+    "icsBtn": "✦ Gavēšu kopā — pievienot kalendāram (.ics)",
+    "icsTitle": "Ekadaši gavēnis",
+    "icsNote": "Lejupielādē nākamā Ekadaši atgādinājumu savā telefona vai datora kalendārā (Google, Apple, Outlook).",
+    "guideTitle": "Kā pareizi ievērot Ekadaši dienas Latvijā",
+    "guideCards": [
+      ["1. Sagatavošanās (Dašami — 10. diena)", "Dienu pirms Ekadaši ieteicams ēst vienkāršu, vieglu augu pārtiku, dzert pietiekami daudz tīra ūdens un izvairīties no vēlām, smagām vakariņām."],
+      ["2. Ekadaši diena (3 izvēles līmeņi)", "Klasiski izvēlas vienu no 3 līmeņiem atbilstoši pieredzei un veselībai: (a) atturēšanās no graudiem un pākšaugiem, (b) 24–36h tīra ūdens un zāļu tēju gavēnis, vai (c) tradicionālais Nirjala (tikai pieredzējušiem)."],
+      ["3. Iziešana (Parana — 12. dienas rīts)", "Gavēni pārtrauc nākamās dienas (Dvadaši) rītā pēc saullēkta — vispirms ar glāzi silta ūdens, tad ar augli, tvaicētiem dārzeņiem vai vieglu putru."]
+    ],
+    "tableTitle": "Ekadaši dienas 2027. gadā (Rīgas laiks)",
+    "tableHeaders": ["Datums", "Nedēļas diena", "Mēness fāze", "Iziešana (Parana)"],
+    "phaseShukla": "Šukla — augošs Mēness",
+    "phaseKrishna": "Krišna — dilstošs Mēness",
+    "paranaFmt": "{0}, pēc saullēkta ({1})",
+    "moonTitle": "Jaunmēness un pilnmēness 2027. gadā (Rīgas laiks)",
+    "moonHeaders": ["Datums", "Fāze", "Precīzs laiks"],
+    "newMoon": "🌑 Jaunmēness",
+    "fullMoon": "🌕 Pilnmēness",
+    "calcNote": "Datumi aprēķināti astronomiski: Ekadaši diena ir tā, kurā 11. Mēness diena (tithi) ir spēkā saullēktā Rīgā. Tradicionālie Vaišnavu kalendāri papildu noteikumu dēļ dažkārt var atšķirties par vienu dienu.",
+    "faqTitle": "Biežākie jautājumi par Ekadaši gavēni",
+    "faqs": [
+      ["Cik ilgi ilgst Ekadaši gavēnis?", "Klasiskais pilnais cikls ilgst aptuveni 32–36 stundas — no iepriekšējās dienas (10. Mēness dienas) saulrieta vai vakara līdz 12. Mēness dienas (Dvadaši) rītam pēc saullēkta. Iesācēji bieži sāk ar 24 stundu ciklu vai vieglu dienu bez graudiem."],
+      ["Ko drīkst dzert un ēst Ekadaši dienā?", "Ūdens gavēņa variantā dzer tīru siltu vai istabas temperatūras ūdeni un nesaldinātu zāļu tēju. Savukārt vieglajā (Annakalpa) variantā tradicionāli izslēdz visus graudaugus, miltus un pākšaugus, bet lieto dārzeņus, augļus un riekstus."],
+      ["Kāpēc Ekadaši datumi katru gadu mainās?", "Ekadaši tiek aprēķināts pēc Mēness (sinodiskā) kalendāra — 11. tithi pēc jaunmēness un pilnmēness, tāpēc Saules kalendārā datumi katru mēnesi nobīdās par 14–15 dienām."],
+      ["Ko darīt, ja Ekadaši dienā ir liela slodze darbā?", "Izvēlies sev piemērotu un mierīgu režīmu — piemēram, uzturu bez graudiem un saldumiem vai 16–24h ūdens gavēni ar pietiekamu ūdens un elektrolītu uzņemšanu."]
+    ]
+  },
+  "glossaryMeta": {
+    "title": "Gavēņa un garīgo prakšu glosārijs — 20 termini",
+    "metaDesc": "Skaidrojošā vārdnīca par gavēni un apziņas praksēm: Upavāsa, Ekadaši, Agni, Bigu, Njungne, Hesychia, Autofāgija, Ketonvielas, Rigpa, Tummo, Milam un Trataka.",
+    "eyebrow": "✦ 20 pamatjēdzieni",
+    "h1": "Slepenais Glosārijs",
+    "lead": "Seno Austrumu un Rietumu tradīciju jēdzienu un mūsdienu fizioloģijas terminu skaidrojums vienuviet.",
+    "searchPlaceholder": "Meklēt terminu (piem., Ekadaši, Autofāgija, Tummo, Ketonvielas)..."
+  },
+  "glossary": [
+    ["Upavāsa (sanskrits)", "„Uzturēties tuvu”; vēdiskais gavēņa nosaukums, kura mērķis ir iekšējais tuvums ar savu patieso būtību un mieru, nevis tikai mehāniska atteikšanās no ēdiena."],
+    ["Ekadaši (sanskrits)", "11. Mēness diena pēc jaunmēness un pilnmēness; divas dienas mēnesī, ko Indijas tradīcijā uzskata par vislabvēlīgākajām gavēnim un prāta attīrīšanai."],
+    ["Agni (sanskrits)", "Iekšējā gremošanas un transformācijas uguns Ājurvēdā, kas pārstrādā gan pārtiku, gan maņu iespaidus; gavēņa laikā tā palīdz attīrīt uzkrātos pārpalikumus (Amu)."],
+    ["Bigu (ķīniešu)", "„Atturēšanās no pieciem graudiem”; daoistu prakse, kas apvieno atteikšanos no smagas cietes pārtikas ar lēnu diafragmālu elpošanu un Cji cirkulāciju."],
+    ["San Shi (ķīniešu)", "„Trīs tārpi” daoistu iekšējā alķīmijā; simbolisks apzīmējums zemākajām tieksmēm un mikrofloras disbalansam, kas pieprasa cukuru un smagus graudus."],
+    ["Njungne / Nyung Ne (tibetiešu)", "Divu dienu Tibetas budisma attīrīšanās un līdzjūtības prakse, kurā apvieno gavēni ar pilnīgu klusēšanu (Mauna) un meditāciju."],
+    ["Hesychia (grieķu)", "Dziļš, modrs iekšējais klusums un sirds miers, ko kopa kristīgie Tuksneša Tēvi, apvienojot mērenu gavēni ar uzmanības disciplīnu (Nepsis)."],
+    ["Nafs (arābu)", "Sūfismā cilvēka nemierīgais, impulsīvais ego un kaislību dzinulis, ko apzināts gavēnis palīdz nomierināt un līdzsvarot."],
+    ["Khalwa / Halva (arābu)", "Apzināta vientulības, klusuma un minimāla uztura retrīta prakse sūfiju tradīcijā iekšējās sirds skaidrības (Qalb) atklāšanai."],
+    ["Ta'anit (ivrits)", "Garīgās pārskatīšanas un gavēņa prakse jūdaismā; Ta'anit Dibur apzīmē apzinātu runas gavēni jeb izvairīšanos no tukšām sarunām."],
+    ["Autofāgija (grieķu „pašapēšanās”)", "2016. gada Nobela prēmijā (Jošinori Ohsumi) novērtēts šūnu pašattīrīšanās mehānisms, kurā gavēņa laikā šūnas pārstrādā bojātos proteīnus un organellas jaunā materiālā."],
+    ["Ketonvielas", "Enerģijas molekulas (piem., beta-hidroksibutirāts), ko aknas sintezē no taukskābēm pēc glikogēna izsīkšanas, nodrošinot smadzenēm vienmērīgu degvielu."],
+    ["Rigpa (tibetiešu)", "Tīrā, neaptumšotā klātbūtnes apziņa jeb Neitrālā Vērotāja stāvoklis Dzogčena tradīcijā — brīva no automātiskas domu vērtēšanas."],
+    ["Tummo (tibetiešu)", "„Iekšējās uguns” prakse, kurā ritmiska elpošana, elpas aizture un koncentrācija vēdera centrā rada izteiktu iekšēju siltumu un tonusu."],
+    ["Milam (tibetiešu)", "Tibetas sapņu joga — uzmanības treniņš skaidras apzinātības saglabāšanai sapņu (REM) fāzes laikā."],
+    ["Mauna (sanskrits)", "Apzinātas klusēšanas un informācijas klusuma prakse, kas novērš enerģijas izšķiešanu liekās sarunās un nomierina nervu sistēmu."],
+    ["Yangti (tibetiešu)", "Meditatīva atpūta pilnīgā tumsā, kas noņem ārējo vizuālo pārsātinājumu un atjauno dabisko miega un uzmanības ritmu."],
+    ["Nada (sanskrits)", "Skaņa un vibrācija; Nada Joga izmanto balss rezonansi (piem., Bhramari) un klusuma klausīšanos iekšējā līdzsvara atjaunošanai."],
+    ["Dantian (ķīniešu)", "„Eliksīra lauks”; galvenais fiziskā līdzsvara un elpas uzmanības centrs daoistu praksēs vēdera lejasdaļā zem nabas."],
+    ["Trataka (sanskrits)", "Nekustīga, mierīga skatiena koncentrācija uz vienu punktu (visbiežāk bišu vaska sveces liesmu), kas aptur acu mikrokustības un nomierina domu plūsmu."]
+  ],
+  "experiences": {
+    "title": "Ūdens gavēņa pieredzes un atbildes uz jautājumiem",
+    "metaDesc": "Lasītāju pieredzes par 24 stundu un 3 dienu ūdens gavēni, Ekadaši ritmu, Mauna klusumu un atbildes uz biežākajiem praktiskajiem jautājumiem.",
+    "eyebrow": "✦ Kopienas pieredžu arhīvs",
+    "h1": "Gavēņa Pieredzes, Jautājumi & Kopiena",
+    "lead": "Reāli novērojumi par 24h un 36h Ekadaši cikliem, 3 dienu ūdens gavēni, elpošanas tehnikām un mierīgu iziešanu (refeeding).",
+    "formTitle": "Dalīties ar savu pieredzi vai jautājumu",
+    "formNote": "Tavs ieraksts tūlītēji saglabāsies un parādīsies šajā pārlūkā; redakcijas apkopotās pieredzes lasāmas zemāk.",
+    "authorLabel": "Vārds vai iniciāļi",
+    "authorPh": "Piem., Līga K.",
+    "typeLabel": "Prakses veids un ilgums",
+    "types": ["Ūdens gavēnis • 24 stundas", "Ūdens gavēnis • 36 stundas (Ekadaši)", "Ūdens gavēnis • 3 dienas (72h)", "Klusuma diena (Mauna) + gavēnis", "[?] Jautājums redakcijai"],
+    "textLabel": "Tava pieredze un galvenie secinājumi",
+    "textPh": "Kas palīdzēja visvairāk? Kā noritēja iziešana no gavēņa?",
+    "submitBtn": "Pievienot ierakstu",
+    "tgBadge": "Tiešsaistes kopiena",
+    "tgTitle": "Telegram domubiedru kanāls",
+    "tgDesc": "Saņem atgādinājumus dienu pirms katra Ekadaši, lasi īsus elpošanas un iziešanas padomus un gavē kopā ar domubiedriem Latvijā.",
+    "tgBtn": "Atvērt Telegram kanālu",
+    "curatedTitle": "Tipiski scenāriji un redakcijas atbildes",
+    "curatedNote": "Ilustratīvi piemēri apkopoti no biežākajām gavēņa pieredzēm un jautājumiem; tie nav konkrētu personu atsauksmes.",
+    "userTitle": "Tavi ieraksti šajā ierīcē",
+    "curated": [
+      ["Ilustratīvs piemērs #1", "Ūdens gavēnis • 36h (Ekadaši)", "Pirmo reizi ievēroju pilnu 36 stundu Ekadaši ciklu no vakara līdz aiznākamajam rītam. Grūtākais brīdis bija ap 18. stundu ierastajā pusdienu laikā — izdzerot siltu ūdeni ar šķipsnu Himalaju sāls un izpildot 10 Kvadrāta elpošanas ciklus, izsalkums pārgāja 15 minūtēs. Otrās dienas rītā pamodos bez modinātāja ar pārsteidzoši skaidru galvu."],
+      ["Ilustratīvs piemērs #2", "Ūdens gavēnis 3 dienas (72h)", "Gatavojos trīs dienas iepriekš, izslēdzot kafiju, maizi un saldumus (pēc Bigu principa). Pateicoties tam, 3 dienu ūdens gavēnis pagāja bez jebkādām galvassāpēm! Trešajā dienā izjutu ļoti dziļu mieru meža pastaigā. Iziešanu sāku ar siltu dārzeņu buljonu un tvaicētu ķirbi."],
+      ["Ilustratīvs piemērs #3", "24h gavēnis + Mauna un Trataka", "Apvienoju svētdienas 24 stundu gavēni ar izslēgtu telefonu un vakara Trataka sveces meditāciju. Sapratu, cik bieži ikdienā ēdu nevis aiz izsalkuma, bet no noguruma un informācijas pārslodzes."],
+      ["✓ Atbildēts • Jautājums", "Kāpēc gavēņa laikā salst rokas un kājas?", "Tas ir pilnīgi dabisks fizioloģisks process: pazeminoties insulīnam un organismam taupot siltumu, perifērie asinsvadi nedaudz sašaurinās. Lieliski palīdz silts ūdens (nevis auksts!), kustīga pastaiga, siltas zeķes un 3–5 minūtes mērenas diafragmālas vai Tummo elpošanas."],
+      ["✓ Atbildēts • Jautājums", "Vai ūdens gavēņa laikā drīkst dzert kafiju?", "Tīra šūnu atpūtas, cirkadiānā ritma un nervu sistēmas miera labad gavēņa dienās ieteicams palikt tikai pie tīra silta ūdens un maigas bezkofeīna zāļu tējas, jo kofeīns tukšā dūšā var strauji paaugstināt kortizolu un kairināt kuņģa gļotādu."]
+    ]
+  },
+  "course": {
+    "title": "Apzināta gavēņa kurss — 6 moduļu programma",
+    "metaDesc": "Strukturēta 6 moduļu apzināta gavēņa izglītības programma latviešu valodā: sagatavošanās, elektrolīti, elpas tehnikas, Ekadaši ritms un droša 24h–72h iziešana.",
+    "eyebrow": "✦ Strukturēta 6 moduļu izglītības programma",
+    "h1": "✦ Apzināta Fastinga un Iekšējā Miera Kurss",
+    "lead": "Praktiska, soli-pa-solim izstrādāta programma cilvēkiem, kuri vēlas apgūt 24h–72h ūdens gavēni un Ekadaši ritmu mierīgi, droši un ar skaidru sapratni par ķermeņa fizioloģiju un uzmanības praksēm.",
+    "benefitsTitle": "Ko tu apgūsi šajā programmā",
+    "benefits": [
+      ["Sagatavošanās bez stresa", "Kā 3 dienās pirms gavēņa pielāgot uzturu, lai izvairītos no kofeīna un cukura atcelšanas galvassāpēm."],
+      ["Izsalkuma viļņu vadība", "Praktiski elpošanas un Neitrālā Vērotāja protokoli, kas 15 minūtēs neitralizē grelīna viļņus."],
+      ["Elektrolītu un ūdens balanss", "Skaidras proporcijas dažādiem gavēņa ilgumiem enerģijas un sirds ritma komfortam."],
+      ["Dziļāka miega un sapņu kvalitāte", "Vakara tumsas (Mini-Yangti) un Trataka rituāli mierīgam miegam gavēņa naktīs."],
+      ["Drošs Refeeding plāns", "Stundu pa stundai izrakstīta iziešanas ēdienkarte, kas pasargā gremošanu un nostiprina ieguvumus."],
+      ["Ilgtermiņa Ekadaši sistēma", "Kā padarīt divas vieglas attīrīšanās dienas mēnesī par dabisku un patīkamu dzīvesveida daļu."]
+    ],
+    "tiers": [
+      ["Starts", "€29", "1.–2. pamata modulis, pirmā 24h–36h gavēņa čeklists un elektrolītu ceļvedis PDF formātā."],
+      ["Pilnais Kurss • Populārākais", "€69", "Visi 6 video un teksta moduļi, vadītas audio elpošanas prakses un pilnais 24h/72h Refeeding PDF ceļvedis."],
+      ["Individuālais Atbalsts", "€149", "Pilnā 6 moduļu programma + personīga jautājumu un atbilžu sesija sava mēneša ritma izveidei."]
+    ],
+    "modulesTitle": "6 moduļu mācību programma",
+    "modules": [
+      ["1. modulis: Sagatavošanās, kontrindikācijas un pamati", "Kam gavēnis ir piemērots un kad no tā jāatturas; metabolā elastība, 3 dienu maigā ieeja bez ogļhidrātu šoka un mājas vides sagatavošana."],
+      ["2. modulis: Grelīna fizioloģija un Neitrālais Vērotājs", "Kāpēc izsalkums nepieaug bezgalīgi, bet darbojas viļņos; praktiska impulsu marķēšana un iekšējā dialoga nomierināšana."],
+      ["3. modulis: Elpas alķīmija, siltums un enerģija", "Kvadrāta elpošana, 4-7-8 vakara protokols, Bhramari rezonanse un drošs mērenais Tummo cikls pret salšanu."],
+      ["4. modulis: Informācijas gavēnis (Mauna), miegs un sapņi", "Kā apvienot uztura pauzi ar atpūtu no ekrāniem un izmantot gavēņa nakts skaidrību pašrefleksijai."],
+      ["5. modulis: Ekadaši un sezonālais gada ritms", "Divu nedēļu un ceturkšņa ciklu plānošana saskaņā ar darba slodzi, fiziskajām aktivitātēm un gadalaikiem Latvijā."],
+      ["6. modulis: Zelta likums — droša iziešana (Refeeding)", "Gremošanas enzīmu pakāpeniska pamodināšana, kļūdas, no kurām jāizvairās, un 24 stundu atjaunojošā ēdienkarte."]
+    ],
+    "faqTitle": "Biežākie jautājumi par kursu",
+    "faqs": [
+      ["Vai programma ir piemērota pilnīgiem iesācējiem?", "Jā. Pirmais modulis sākas ar maigu 14–16 stundu nakts pauzi un 24 stundu ciklu, soli pa solim izskaidrojot katru sajūtu."],
+      ["Vai šis kurss ir medicīniska ārstēšana?", "Nē. Kurss ir kultūrvēsturiska un pašizglītības programma veseliem pieaugušajiem. Jebkuru hronisku saslimšanu vai medikamentu lietošanas gadījumā obligāti jākonsultējas ar savu ārstu."],
+      ["Kā pieteikties nākamajai grupai un saņemt bezmaksas čeklistu?", "Aizpildi pieteikuma anketu blakus — tu tiksi iekļauts prioritārajā sarakstā un saņemsi uzaicinājumu tiklīdz atvērsies reģistrācija."]
+    ],
+    "formTitle": "Pieteikties prioritārajā sarakstā",
+    "formSub": "Aizpildi anketu — tiks atvērts tavs e-pasta klients ar sagatavotu pieteikumu redakcijai. Saņemsi kursa atvēršanas paziņojumu un „Pirmā 24h/36h gavēņa čeklistu”.",
+    "mailSubject": "Pieteikums: Apzināta gavēņa kurss",
+    "nameLabel": "Vārds",
+    "emailLabel": "E-pasta adrese",
+    "planLabel": "Interesējošais formāts",
+    "planOpts": ["Starts (€29)", "Pilnais Kurss (€69)", "Individuālais Atbalsts (€149)"],
+    "qLabel": "Tavs jautājums vai pieredzes līmenis (nav obligāti)",
+    "submitBtn": "Pieteikties jaunumiem"
+  },
+  "shop": {
+    "title": "Prakses piederumi un ceļveži",
+    "soonLabel": "Drīzumā pieejams",
+    "metaDesc": "Atlasīti digitālie gavēņa un iziešanas (Refeeding) PDF ceļveži, audio meditācijas, bišu vaska sveces Trataka praksei un tīri elektrolīti.",
+    "eyebrow": "✦ Atlasīti resursi mierīgai praksei",
+    "h1": "Ceļvežu un Rituālu Piederumu Katalogs",
+    "lead": "Rūpīgi atlasīti digitālie materiāli un dabīgi ikdienas prakses priekšmeti, kas palīdz uzturēt mieru, siltumu un kārtību gavēņa un meditācijas dienās.",
+    "items": [
+      ["Digitāls PDF", "24h/36h Gavēņa & Refeeding Ceļvedis", "Izdrukājams stundu plāns, elektrolītu tabula un detalizēta 24 stundu iziešanas ēdienkarte.", "€9"],
+      ["Audio komplekts", "Neitrālā Vērotāja & Elpas Meditācijas", "3 augstas kvalitātes vadīti audio ieraksti latviešu valodā (10, 15 un 20 minūtes).", "€14"],
+      ["Dabīgs roku darbs", "100% Bišu vaska sveces Trataka praksei", "Komplektā 6 tīra Latvijas bišu vaska sveces ar mierīgu, vienmērīgu un nedūmojošu liesmu.", "€12"],
+      ["Minerālvielas", "Nerafinēts sāls & tīri elektrolīti bez cukura", "Sabalanēts nātrija, kālija un magnija maisījums bez saldinātājiem un krāsvielām ūdens gavēņa dienām.", "€16"],
+      ["Digitāls PDF", "Milam Sapņu & Klusuma Dienasgrāmata", "Strukturēta 60 dienu burtnīca rīta sapņu atslēgvārdu, Ekadaši ciklu un atziņu fiksēšanai.", "€7"],
+      ["Ikdienas rituāls", "Borsilikāta stikla ūdens pudele (1 L)", "Karstumizturīga tīra stikla pudele siltam ūdenim un zāļu uzlējumiem ar aizsargapvalku.", "€24"]
+    ]
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privātuma un sīkdatņu politika",
+      "metaDesc": "Privātuma politika, GDPR datu aizsardzības principi, localStorage izmantošana un Google AdSense sīkdatņu informācija vietnē Nedaudz vairāk gaismas.",
+      "h1": "Privātuma un Sīkdatņu Politika",
+      "sections": [
+        ["1. Vispārīgie noteikumi", "Vietne „Nedaudz vairāk gaismas” ciena katra apmeklētāja privātumu un apstrādā datus saskaņā ar Eiropas Savienības Vispārīgo datu aizsardzības regulu (GDPR / VDAR). Lielākā daļa interaktīvo rīku (gavēņa taimeris, elpošanas taimeris, krāsu režīms un personīgās piezīmes) darbojas lokāli jūsu pārlūkprogrammā (localStorage), nenosūtot šos datus uz ārējiem serveriem."],
+        ["2. Sīkdatnes un Google AdSense reklāmas", "Vietnes uzturēšanai un bezmaksas satura nodrošināšanai atsevišķās informatīvajās sadaļās (rakstos un kalendārā) pēc jūsu nepārprotamas piekrišanas var tikt rādītas Google AdSense reklāmas. Trešās puses piegādātāji, tostarp Google, izmanto sīkdatnes (piemēram, DoubleClick DART sīkdatni), lai rādītu reklāmas, pamatojoties uz lietotāja iepriekšējiem šīs vai citu tīmekļa vietņu apmeklējumiem."],
+        ["3. Google Consent Mode v2 un atteikšanās tiesības", "Reklāmu sīkdatnes un personalizācija tiek aktivizētas tikai pēc jūsu izvēles Google sertificētajā piekrišanas pārvaldības logā (CMP), kas atbilst IAB TCF v2.2 un Google Consent Mode v2 prasībām. Jūs jebkurā brīdī varat mainīt savu izvēli, nospiežot „Sīkdatņu iestatījumi” lapas kājenē, vai atteikties no personalizētām reklāmām Google lapā „Mans reklāmu centrs” (https://myadcenter.google.com)."],
+        ["4. Lietotāja iesniegtā informācija un tiesības", "Ja brīvprātīgi ievadāt savu e-pasta adresi jaunumu saņemšanai vai sazināties ar redakciju, dati tiek izmantoti tikai pieprasītās atbildes sniegšanai un nekad netiek pārdoti vai nodoti trešajām pusēm. Jums ir tiesības pieprasīt savu datu labošanu vai pilnīgu dzēšanu, rakstot uz redakcijas e-pastu."]
+      ]
+    },
+    "terms": {
+      "title": "Lietošanas noteikumi un veselības atruna",
+      "metaDesc": "Vietnes Nedaudz vairāk gaismas lietošanas noteikumi, izglītojošā un kultūrvēsturiskā satura raksturs un svarīga veselības drošības atruna.",
+      "h1": "Lietošanas Noteikumi un Veselības Atruna",
+      "sections": [
+        ["1. Izglītojošs un kultūrvēsturisks mērķis", "Viss vietnē „Nedaudz vairāk gaismas” publicētais saturs — tostarp raksti par pasaules kultūru tradīcijām, elpošanas praksēm, kalkulatori un taimeri — ir sagatavots tikai vispārīgiem informatīviem, kultūrvēsturiskiem un pašizglītības nolūkiem."],
+        ["2. Ne-medicīniska atruna (YMYL)", "Vietnes autori un uzturētāji nesniedz medicīniskus pakalpojumus, nenosaka diagnozes un neizraksta ārstēšanu. Nekāda informācija šajā vietnē nav uzskatāma par ārsta konsultācijas aizstājēju. Pirms jebkura gavēņa režīma, uztura maiņas vai elpošanas prakses uzsākšanas vienmēr konsultējieties ar savu ģimenes ārstu vai kvalificētu veselības aprūpes speciālistu."],
+        ["3. Kontrindikācijas", "Gavēnis nav piemērots un to nedrīkst praktizēt grūtniecības un zīdīšanas laikā, bērniem un pusaudžiem, cilvēkiem ar ēšanas traucējumiem (vai to vēsturi), 1. tipa cukura diabētu, nepietiekamu ķermeņa svaru, smagām sirds, aknu vai nieru saslimšanām, kā arī lietojot recepšu medikamentus bez tiešas ārsta uzraudzības."],
+        ["4. Autortiesības", "Vietnes teksti, struktūra un dizaina elementi ir aizsargāti ar autortiesībām. Citējot materiālus, lūdzam norādīt aktīvu hipersaiti uz pirmavotu."]
+      ]
+    },
+    "about": {
+      "title": "Par projektu un redakcijas metodoloģiju",
+      "metaDesc": "Uzzini par kultūrvēsturisko un izglītojošo projektu Nedaudz vairāk gaismas: pasaules seno gavēņa tradīciju izpēte, zinātniskie avoti un trīsvalodu arhīvs.",
+      "h1": "Par Projektu „Nedaudz vairāk gaismas”",
+      "sections": [
+        ["Projekta misija", "„Nedaudz vairāk gaismas” (A Little More Light • Немного больше света) ir trīsvalodu digitālais zināšanu arhīvs un praktisko rīku vide, kas apvieno pasaules seno kultūru pieredzi ar mūsdienu skaidru, racionālu skatījumu uz uzmanības higiēnu, elpu un periodisku atturēšanos."],
+        ["Redakcijas pieeja un avoti (E-E-A-T)", "Veidojot rakstus, mēs balstāmies divos pīlāros: (1) klasiskajos kultūras un filozofijas pirmavotos (Ājurvēdas traktāti, antīkā grieķu filozofija, Filokālija, daoistu un Tibetas teksti) un (2) mūsdienu recenzētajos fizioloģijas pētījumos par šūnu autofāgiju, cirkadiānajiem ritmiem un autonomās nervu sistēmas regulāciju. Mēs konsekventi noraidām fanātismu, galējības un nepamatotus medicīniskus apgalvojumus."],
+        ["Kāpēc trīs valodas?", "Projekts radīts Latvijā ar īpašu rūpību par kvalitatīvu saturu latviešu valodā, vienlaikus nodrošinot pilnvērtīgas angļu un krievu valodas versijas starptautiskajiem lasītājiem."]
+      ]
+    },
+    "contact": {
+      "title": "Kontakti un saziņa ar redakciju",
+      "metaDesc": "Sazinies ar projekta Nedaudz vairāk gaismas redakciju: jautājumi, ieteikumi satura papildināšanai un sadarbība.",
+      "h1": "Kontakti un Saziņa",
+      "lead": "Priecāsimies par jūsu jautājumiem, precizējumiem, pieredzes stāstiem un sadarbības priekšlikumiem.",
+      "emailLabel": "Redakcijas e-pasts:",
+      "hoursLabel": "Atbildes laiks: darba dienās 24–48 stundu laikā.",
+      "formTitle": "Nosūtīt ziņojumu",
+      "nameField": "Jūsu vārds",
+      "emailField": "Jūsu e-pasts",
+      "msgField": "Ziņojums",
+      "sendBtn": "Nosūtīt ziņojumu",
+      "mailSubject": "Ziņojums no vietnes Nedaudz vairāk gaismas"
+    }
+  }
+}

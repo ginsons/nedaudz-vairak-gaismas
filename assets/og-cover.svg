@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a3ff3e"/>
+      <stop offset="100%" stop-color="#4dff9e"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="20%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#a3ff3e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#040b07" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#4dff9e" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#040b07" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#040b07"/>
+  <rect width="1200" height="630" fill="url(#orb1)"/>
+  <rect width="1200" height="630" fill="url(#orb2)"/>
+  <rect x="60" y="60" width="1080" height="510" rx="32" fill="#0b1c12" fill-opacity="0.72" stroke="#a3ff3e" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M150 185 L162 223 L200 235 L162 247 L150 285 L138 247 L100 235 L138 223 Z" fill="url(#neon)"/>
+  <text x="230" y="225" fill="#eefbe8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="56" font-weight="800">Nedaudz vairāk gaismas</text>
+  <text x="230" y="280" fill="#a3ff3e" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="600">A Little More Light  •  Немного больше света</text>
+  <text x="110" y="385" fill="#9ebba4" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30">9 Pasaules Senās Gavēņa Tradīcijas • 8 Garīgās Prakses • Ekadaši Kalendārs</text>
+  <text x="110" y="435" fill="#9ebba4" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="26">Ancient Fasting Traditions • Breathwork Timer • Secret Glossary</text>
+</svg>

@@ -1,0 +1,658 @@
+{
+  "lang": "en",
+  "ogLocale": "en_US",
+  "prefix": "en",
+  "brand": "A Little More Light",
+  "brandSub": "Nedaudz vairāk gaismas • Немного больше света",
+  "ui": {
+    "skip": "Skip to main content",
+    "nav": {
+      "home": "Home",
+      "tradicijas": "Traditions",
+      "prakses": "Practices",
+      "ekadasi": "Ekadashi 2027",
+      "glosarijs": "Glossary",
+      "pieredzes": "Experiences",
+      "veikals": "Shop",
+      "kurss": "✦ Course"
+    },
+    "footer": {
+      "about": "About",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "contact": "Contact",
+      "cookies": "Cookie Settings",
+      "rights": "© 2026–2027 A Little More Light. All rights reserved."
+    },
+    "breadcrumbHome": "Home",
+    "tocTitle": "Table of Contents",
+    "shareTitle": "Share",
+    "copyLink": "🔗 Copy link",
+    "adLabel": "Advertisement",
+    "disclaimerTitle": "Important non-medical disclaimer:",
+    "disclaimerText": "The content of “A Little More Light” is based on world cultural history, philosophy, traditional spiritual practices and personal experience. Everything published here is intended for informational and educational purposes only and is not a substitute for consultation, diagnosis or treatment by a qualified physician.",
+    "updatedLabel": "Updated:",
+    "soonBadge": "Coming soon",
+    "menuLabel": "Menu",
+    "themeLabel": "Toggle color mode",
+    "langLabel": "Language",
+    "closeLabel": "Close",
+    "mainNavLabel": "Main navigation",
+    "breadcrumbLabel": "Breadcrumb",
+    "sosBtn": "⚡ SOS: I’m hungry!",
+    "sosTitle": "⚡ SOS: Help for a hunger wave",
+    "sosLead": "A wave of the hunger hormone (ghrelin) peaks and passes naturally within 15–20 minutes. You are not this impulse — you are the Neutral Observer.",
+    "sosStep1": "Slowly drink a glass of warm water with a pinch of unrefined sea or Himalayan salt.",
+    "sosStep2": "Start 2 minutes of box breathing (4-4-4-4) to switch your nervous system into a calmer mode.",
+    "sosStep3": "Quietly ask yourself: “Who is calmly observing this sensation in my belly right now?”",
+    "sosStartBtn": "▶ Start 2-min breathing"
+  },
+  "home": {
+    "title": "Water Fasting, Autophagy by the Hour & Ekadashi Calendar",
+    "metaDesc": "Explore 9 ancient fasting traditions, the autophagy timeline by the hour (16h–72h), 8 practices with a breathing timer and the Ekadashi calendar 2027.",
+    "eyebrow": "✦ Ancient traditions • Autophagy • Breathwork",
+    "h1Before": "Find ",
+    "h1Accent": "a little more light",
+    "h1After": " in inner silence and mindful fasting",
+    "lead": "A cultural-history and practical knowledge archive: 9 ancient fasting traditions from around the world, fasting by the hour and the autophagy timeline, 8 attention and breathing practices with a built-in neon timer, and the Ekadashi calendar for 2026–2027.",
+    "cta1": "Explore 9 traditions",
+    "cta2": "▶ Breathing timer",
+    "timerTitle": "Live Fasting Timer",
+    "timerStart": "Start",
+    "timerStop": "Stop",
+    "timerOpts": [["16", "16 hours (16:8)"], ["24", "24 hours (water fast)"], ["36", "36 hours (Ekadashi rhythm)"], ["72", "72 hours (deep cycle)"]],
+    "cards": [
+      ["tradIndex", "9 articles", "9 Ancient Traditions", "From Vedic Upavasa and Taoist Bigu to Pythagoras, the Desert Fathers and the Essenes."],
+      ["prakses", "24 techniques", "Spiritual Practices", "The Neutral Observer, Tummo breathing, lucid dreaming (Milam), Trataka and Misogi."],
+      ["ekadasi", "2027", "Ekadashi Calendar", "Exact 11th lunar days (Riga time), the full-moon rhythm and fast-breaking (Parana) times."],
+      ["glosarijs", "20 terms", "Secret Glossary", "Upavasa, Agni, autophagy, ketones, Rigpa, Nyungne, Mauna and other key concepts."]
+    ],
+    "hourlyTitle": "Autophagy Timeline and Fasting by the Hour: What Happens in Body and Mind (12h–72h)",
+    "hourlyLead": "Ancient observations about the “inner fire” (Agni) and mental clarity align remarkably well with modern cell biology and the metabolic stages of a water fast:",
+    "hourlyHeaders": ["Time window", "Physiological process", "State of mind and recommended practice"],
+    "hourlyRows": [
+      ["12–14 hours", "Insulin levels fall, liver glycogen stores begin to run low and blood sugar stabilizes.", "The afternoon slump fades. A great moment for a gentle walk in fresh air."],
+      ["16–18 hours", "Fat breakdown (lipolysis) speeds up and early cellular self-cleaning, or autophagy, begins.", "The first habitual ghrelin wave appears — use the Neutral Observer technique and warm water."],
+      ["24 hours", "A 24-hour water fast fully depletes liver glycogen; the liver actively produces ketones (BHB) and BDNF rises.", "Mental clarity and inner quiet become noticeable. An ideal time for an evening Trataka practice."],
+      ["36 hours", "The classic Ekadashi cycle (from one evening to the morning two days later): deep autophagy and rest for the gut lining.", "Emotional balance, lightness in the body and especially vivid morning dreams (Milam)."],
+      ["48–72 hours", "Autophagy peaks, IGF-1 drops, immune cell renewal is activated and dopamine receptor sensitivity is restored.", "Deep meditative calm (Hesychia). Requires rest, Mauna silence and a carefully planned refeeding."]
+    ],
+    "refeedTitle": "Breaking a 24-Hour or 3-Day Water Fast Safely (Refeeding Guide)",
+    "refeedLead": "Ancient traditions agree: how you break a fast matters as much as the fast itself. After 24–72 hours without food, your digestive enzymes wake up gradually:",
+    "refeedSteps": [
+      ["Step 1 (hour 0–1)", "Drink a glass of warm, pure water or a mild herbal infusion; after a 36–72h cycle, have a small cup of warm vegetable broth without hot spices."],
+      ["Step 2 (hours 2–4)", "A small portion of lightly steamed or stewed vegetables (pumpkin, zucchini, carrot) with a teaspoon of quality olive oil or ghee."],
+      ["Step 3 (first evening)", "A moderate, simple meal without refined sugar, fried food, heavy meat or overeating — let the fire of Agni rekindle evenly."]
+    ],
+    "electroTitle": "Electrolytes and Water Calculator",
+    "electroDesc": "An approximate daily estimate of fluids, salt and magnesium for water fasting days, based on your body weight.",
+    "electroLabel": "Body weight (kg)",
+    "electroBtn": "Calculate amounts",
+    "electroInit": "Enter your weight and press “Calculate amounts”.",
+    "quizTitle": "1-Minute Quiz: Which Ancient Tradition Is Yours?",
+    "quizQ1": "Your main goal right now",
+    "quizQ1Opts": [["rhythm", "Lightness and a regular monthly rhythm"], ["focus", "Sharp focus and mental clarity"], ["energy", "Inner energy and bodily warmth"], ["silence", "Deep silence and an emotional reset"]],
+    "quizQ2": "Preferred fasting length",
+    "quizQ2Opts": [["24", "16–24 hours"], ["36", "36 hours (Ekadashi rhythm)"], ["72", "48–72 hours"]],
+    "quizBtn": "Discover your tradition",
+    "notesTitle": "My Personal Notes and Archive Export",
+    "notesPlaceholder": "Write down how your fast feels, your morning dreams or breathing observations (stored locally on your device)...",
+    "notesExportBtn": "⬇ Export JSON archive"
+  },
+  "traditionsMeta": {
+    "title": "9 Ancient Fasting Traditions: History and Science",
+    "metaDesc": "Compare 9 ancient fasting traditions: Vedic Upavasa and Ekadashi, Taoist Bigu, Pythagoras, Tibetan Nyungne, the Desert Fathers, Sufism, Kabbalah and more.",
+    "eyebrow": "✦ World cultural archive",
+    "h1": "9 Ancient Fasting Traditions of the World",
+    "lead": "From the mountain monasteries of India and China to the philosophical schools of ancient Greece and the Dead Sea desert — discover how different civilizations used mindful abstinence to purify the body and clarify the mind.",
+    "matrixTitle": "Sortable tradition comparison matrix (click a column header)",
+    "matrixHeaders": ["#", "Tradition", "Region / Era", "Typical rhythm", "Main focus"],
+    "timelineTitle": "Historical Timeline",
+    "articleLabels": {
+      "backAll": "← All 9 traditions",
+      "tradNum": "Tradition",
+      "of9": "of 9",
+      "readTime": "Reading time: ~{0} min",
+      "relatedTitle": "Other Ancient Traditions",
+      "tocOverview": "Historical context",
+      "tocSecret": "Secret knowledge",
+      "tocScience": "Modern science",
+      "tocPractice": "Practical application",
+      "secretLabel": "◈ Secret knowledge:",
+      "scienceLabel": "The link to modern science:",
+      "practiceHeading": "How to Apply This Principle Safely Today",
+      "relatedPracticeBtn": "Related spiritual practice →",
+      "nextPractices": "8 Spiritual Practices →"
+    }
+  },
+  "traditions": [
+    {
+      "num": 1,
+      "slug": "vediska-upavasa-ekadasi",
+      "era": "c. 1500 BCE",
+      "region": "Ancient India",
+      "duration": "24–36h (twice a month)",
+      "focus": "Agni fire & Ekadashi rhythm",
+      "relatedPracticeId": "prakse-1",
+      "title": "Vedic & Ayurvedic Tradition (Upavasa and Ekadashi)",
+      "metaDesc": "Learn what Upavasa and Ekadashi fasting mean in the Vedic and Ayurvedic tradition: Agni, the inner fire, clearing Ama and the link to cellular autophagy.",
+      "intro": "India’s ancient texts do not call fasting starvation but Upavasa (upa — near, vasa — to dwell), which literally means “to dwell near the Supreme,” or near one’s true nature. In Ayurveda, fasting belongs to Langhana (lightening) therapy, whose aim is to free Agni — the inner fire of digestion and transformation. When the body is not processing new food, Agni begins to burn up Ama (accumulated metabolic waste, heaviness and mental fog).",
+      "deepDive": "The classical Ayurvedic treatises (the Charaka Samhita and the Ashtanga Hridaya) stress that fasting must never turn into violence against the body: it should be adapted to a person’s constitution (Vata, Pitta, Kapha) and to the season. That is why the regular fortnightly Ekadashi rhythm came to be seen as a universal golden mean — long enough to give the digestive system a full rest, yet moderate enough to preserve everyday working capacity and vitality (Ojas).",
+      "secret": "The Vedic tradition gives special importance to Ekadashi — the 11th day after the full moon and the new moon (twice a month). The ancient teachers believed that on these days the shifts in lunar gravity and atmospheric pressure amplify the movement of fluids in the body and stir restlessness in the mind. Abstaining from grains, or keeping a complete water or dry fast (Nirjala Ekadashi), on this day balances the nervous system and redirects energy from the lower centers toward higher awareness. It was taught that “the true fast happens not only in the belly but also in the senses — when the eyes and the mind stop devouring needless impressions.”",
+      "quote": "“Where overeating ends, Agni awakens; where the tongue grows still, the mind falls silent.”",
+      "science": "Periodic 24–36-hour breaks from food twice a month reduce systemic inflammation, improve insulin sensitivity and trigger cellular self-cleaning (autophagy), in which the body recycles damaged proteins — exactly as Ayurveda describes the burning away of Ama.",
+      "practicalSteps": [
+        "Choose both monthly Ekadashi days as a stable, predictable anchor for health and silence in your calendar.",
+        "During the fast, sip warm water in small mouthfuls — in Ayurveda, warm water sustains Agni and helps flush out metabolic by-products.",
+        "The next morning (Dvadashi), break the fast calmly with warm water and an easily digestible vegetable meal."
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "daoistu-bigu",
+      "era": "c. 600 BCE",
+      "region": "Ancient China",
+      "duration": "3–7+ days without grains",
+      "focus": "Qi circulation & ketosis",
+      "relatedPracticeId": "prakse-6",
+      "title": "Taoist Tradition (Bigu — “Abstaining from Grains”)",
+      "metaDesc": "The Taoist Bigu fasting tradition of ancient China: giving up the five grains, circulating Qi energy, Dantian breathing and its surprising link to ketosis.",
+      "intro": "In ancient China, Taoist masters and mountain hermits developed one of the most unusual arts of fasting — Bigu (literally “avoiding the five grains”). It was not forced starvation and suffering but a gradual transition to “inner nourishment” — a state in which the practitioner reduced solid food to a minimum or gave it up entirely, sustaining vitality through special breathing techniques, swallowing saliva (the “Jade Fluid” practice) and circulating Qi.",
+      "deepDive": "In the historic Mawangdui silk manuscripts (2nd c. BCE), Bigu is described alongside Daoyin breathing and stretching exercises. The Taoists observed that heavy starchy and grain-based food causes sharp energy spikes and crashes, whereas switching to pure water, herbal teas and slow diaphragmatic breathing evens out the pulse and allows hours of meditation without drowsiness.",
+      "secret": "Taoist alchemy spoke of the San Shi (the “Three Worms,” or three inner parasites dwelling in the head, chest and belly). According to legend, they feed on grains and heavy food, breeding laziness, greed and illness and hastening aging. When the supply of grains and carbohydrates is cut off, the San Shi lose their power, the body becomes light and the mind is freed from illusion. During Bigu, practitioners learned to “swallow the morning light and air” — breathing consciously to create an inner feeling of fullness.",
+      "quote": "“Those who eat grain are clever but mortal; those who feed on Qi become clear and live long.”",
+      "science": "When grains and carbohydrates are cut out, the body shifts into ketosis — the liver starts producing ketones (especially beta-hydroxybutyrate), a cleaner and steadier fuel for the brain than glucose. Meanwhile, the idea of the “San Shi” echoes modern discoveries about the gut microbiome with surprising accuracy: certain bacteria and fungi literally send signals to the brain demanding sugar and carbohydrates.",
+      "practicalSteps": [
+        "Cut out sugar, white flour and heavy grains 2–3 days before a water fast — your transition into ketosis will happen without headaches.",
+        "Combine fasting with slow belly (Dantian) breathing and the attention loop of the Microcosmic Orbit.",
+        "Use slow morning movement or a Qigong walk to keep peripheral circulation warm."
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "senas-griekijas-pitagoriesi",
+      "era": "c. 530 BCE",
+      "region": "Ancient Greece",
+      "duration": "24–72h (longer historically)",
+      "focus": "Intellect & BDNF clarity",
+      "relatedPracticeId": "prakse-7",
+      "title": "Ancient Greek Philosophy and the Pythagorean School",
+      "metaDesc": "Why Pythagoras, Plato and Hippocrates practiced fasting: intellectual clarity, a sharper memory and a rise in brain-derived neurotrophic factor (BDNF).",
+      "intro": "In ancient Greece, fasting was not merely a religious ritual — it was a tool for intellectual and physical mastery. Pythagoras, Plato, Socrates and Hippocrates all practiced regular abstinence from food. Before being admitted to the closed Pythagorean school in Croton, students had to pass a rigorous preparatory stage which, according to historical accounts, culminated in a long period of fasting and silence.",
+      "deepDive": "Hippocrates’ school of medicine on the island of Kos was the first in Western history to formulate the idea of Physis — the body’s innate, self-healing intelligence. Greek physicians noticed that at the onset of acute exhaustion or a cold, appetite disappears naturally, because the body diverts all its resources from digestion to cellular defense and repair.",
+      "secret": "Pythagoras believed that heavy digestion “drowns” subtle perception and prevents a person from hearing the “music of the spheres” — the mathematical harmony of the cosmos. He taught that during a fast, memory, dream clarity and the ability to grasp complex patterns become far sharper. The priestesses of the Delphic Oracle (the Pythia) also always fasted and bathed in cold spring water before prophesying, in order to “empty themselves” of personal thoughts.",
+      "quote": "“To eat when you are sick is to feed your sickness.” (Hippocrates) / “I fast for greater physical and mental efficiency.” (Plato)",
+      "science": "Research confirms that a 24–72-hour fast significantly raises levels of BDNF (brain-derived neurotrophic factor) — a protein that promotes the formation of new neural connections, improves memory and protects the brain against degeneration.",
+      "practicalSteps": [
+        "Schedule a 24-hour water fast on a day when you need deep creative thinking, learning or strategic planning.",
+        "Replace evening news with 10 minutes of Trataka concentration or a reading from classical philosophy.",
+        "Write down ideas and conclusions between hours 18 and 24 of the fast, when your focus reaches its peak."
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "tibetas-njungne",
+      "era": "10th–11th c.",
+      "region": "Tibet / Himalayas",
+      "duration": "36h (2-day cycle)",
+      "focus": "Dry phase & Mauna silence",
+      "relatedPracticeId": "prakse-4",
+      "title": "Tibetan Buddhism and Vajrayana (Nyungne — Nyung Ne)",
+      "metaDesc": "Nyungne (Nyung Ne), the two-day purification practice of Tibetan Buddhism: compassion meditation, Mauna silence and the physiology of a short dry fast.",
+      "intro": "Nyungne is one of the most powerful and disciplined purification practices in Tibetan Buddhism, associated with the aspect of compassion (Chenrezig / Avalokiteshvara). One cycle usually lasts two full days: on the first day, only one light vegetarian meal is allowed at midday, while the second day is a complete dry fast — no food, no water and total silence (Mauna) until dawn on the third day.",
+      "deepDive": "The tradition is rooted in the experience of the 11th-century Indian nun Bhikshuni Lakshmi, who underwent a complete inner renewal through deep fasting, silence and meditation. In Tibetan monasteries, Nyungne is always practiced in a calm, cool setting without physical strain, with the emphasis that silence protects the body from losing moisture and prana.",
+      "secret": "Tibetan yogis teach that emotions, attachments and old traumas are recorded not only in the mind but also in the subtle energy channels (nadi) and winds (lung / prana). As long as a person keeps eating and talking, energy flows outward and sustains superficial ego activity. On the second day of Nyungne, when both digestion and speech come to a halt, energy naturally flows into the central channel. This makes it possible to recognize and dissolve deep emotional blocks quickly, leaving a sense of lightness and quiet compassion.",
+      "quote": "“When the mouth falls silent and the belly is empty, the mirror of the heart stops trembling.”",
+      "science": "Short-term abstinence combined with reduced speech and sensory stimulation significantly lowers cortisol, reduces inflammatory markers and shifts the autonomic nervous system toward deep parasympathetic recovery.",
+      "practicalSteps": [
+        "If you choose to try a day of silent fasting, hydrate fully the day before and spend the day in a cool, quiet room.",
+        "Combine the fast with 6–12 hours of Mauna practice — switch off your phone, don’t talk and don’t spend energy on messaging.",
+        "At any sign of dizziness or discomfort, always put your health first and calmly drink some pure water."
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "kristigie-tuksnesa-tevi",
+      "era": "3rd–5th c.",
+      "region": "Egypt, Syria, Palestine",
+      "duration": "Daily 18–24h cycle",
+      "focus": "Hesychia calm & dopamine balance",
+      "relatedPracticeId": "prakse-1",
+      "title": "The Christian Desert Fathers and Hesychasm",
+      "metaDesc": "The fasting teachings of the Desert Fathers and Hesychasm: inner stillness (Hesychia), watching the thoughts (logismoi) and resetting dopamine receptors.",
+      "intro": "In the 3rd–5th centuries, thousands of hermits lived in the deserts of Egypt, Syria and Palestine — the so-called Desert Fathers and Mothers (St. Anthony the Great, Evagrius Ponticus, Macarius of Egypt, Amma Syncletica). They saw fasting as a fundamental tool of Hesychasm — the path to deep inner stillness (Hesychia) and unbroken watchfulness (Nepsis). They often practiced one simple meal a day after sunset, or complete fasts lasting several days.",
+      "deepDive": "In the texts of the Philokalia, the Desert Fathers developed a strikingly precise psychology of attention that anticipated modern cognitive therapy by fifteen centuries. They observed that constant eating acts as an emotional anesthetic that keeps a person from seeing their true inner state.",
+      "secret": "The Desert Fathers discovered a subtle psychological law: the main problem is not hunger itself but logismoi — intrusive chains of thought that surface once a person stops “lulling” themselves with food and entertainment. Fasting works like a magnifying glass for the mind: it brings hidden fears, irritation and restlessness to the surface so they can be calmly seen and released. They also warned against fanaticism: “Excessive fasting breeds pride, but moderate and mindful fasting breeds humility and a clear mind.”",
+      "quote": "“As rain yields no harvest when it falls on rock, so spiritual clarity cannot take root in a heavy, overfed body.” (Sayings of the Desert Fathers)",
+      "science": "Regularly avoiding constant snacking and sweets restores dopamine receptor sensitivity. You stop depending on a steady stream of “quick pleasure” stimuli and regain the ability to concentrate, feel calm and enjoy simple things.",
+      "practicalSteps": [
+        "Keep “clean gaps” with no snacking or sweetened drinks at all, to calm both insulin and dopamine swings.",
+        "When irritation arises during a fast, treat it as a valuable signal to observe, not as a mistake.",
+        "Avoid competing over the number of hours — regularity and humble calm bear the deepest fruit."
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "sufisms-saums-halva",
+      "era": "8th–13th c.",
+      "region": "Middle East / Central Asia",
+      "duration": "Sunrise to sunset",
+      "focus": "Circadian rhythm & purity of heart",
+      "relatedPracticeId": "prakse-5",
+      "title": "Sufism and Esoteric Islamic Fasting (Sawm and Khalwa)",
+      "metaDesc": "The Sufi philosophy of three levels of fasting (al-Ghazali and Rumi): Sawm, the Khalwa retreat, taming the ego (Nafs) and aligning with circadian rhythms.",
+      "intro": "In Islam, the Ramadan fast (Sawm) is one of the Five Pillars — abstaining from food, drink and passions from dawn to sunset. But in Islam’s mystical branch, Sufism (for example, Imam al-Ghazali and Jalal al-Din Rumi), fasting is divided into three levels: the ordinary fast (the fast of the belly), the special fast (the fast of the eyes, ears, tongue and actions) and the highest, the fast of the heart (abstaining from any greedy or ego-driven thoughts).",
+      "deepDive": "In his famous work “The Revival of the Religious Sciences,” al-Ghazali pointed out that a fast in which a person refrains from eating until sunset but quarrels all day or eats three times too much in the evening loses its spiritual meaning. In Sufi poetry, emptiness is never a lack — it is the resonating space of a musical instrument.",
+      "secret": "Sufi orders kept a deeper initiatory practice called Khalwa (Halva), or Chilla — 40 days of solitude in a quiet room on an extremely minimal, simple diet. Its aim was to “tame the Nafs” — the lower, restless ego, which the Sufis compared to an unruly horse. While the Nafs is overfed, it dictates fear, anger and haste; once fasting makes the Nafs light, the Qalb (the pure heart, or intuitive awareness) becomes the master.",
+      "quote": "“Fasting is the hidden path — when your belly is empty, you become a flute through which living music can play. If the flute is stuffed full, no sound comes out.” (Jalal al-Din Rumi)",
+      "science": "Daytime fasting aligned with the cycle of sunlight synchronizes the peripheral circadian clocks in the liver and gut, reduces oxidative stress and regulates the rhythm of the hormones ghrelin (hunger) and leptin (satiety).",
+      "practicalSteps": [
+        "Practice the “threefold fast”: on a fasting day, also consciously abstain from criticism, arguments and information noise.",
+        "Align your eating window with daylight — avoid heavy food late at night.",
+        "In the evening, use a gentle sound and breath practice (such as the Nada Yoga hum) to drift into deep, restorative sleep."
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "judaisms-kabala-taanit",
+      "era": "c. 1000 BCE – 16th c.",
+      "region": "Levant / Safed",
+      "duration": "25 hours",
+      "focus": "Purifying the vessel & Ta'anit Dibur",
+      "relatedPracticeId": "prakse-4",
+      "title": "The Jewish and Kabbalistic Tradition (Ta'anit)",
+      "metaDesc": "Ta'anit and Ta'anit Dibur (the fast of speech) in Judaism and Kabbalah: balancing the vessel (Kli) and the light (Or), plus a complete 25-hour reset.",
+      "intro": "In Jewish tradition, fasting (Ta'anit) is both a day of collective renewal and inner reckoning (for example, Yom Kippur — a complete 25-hour fast from sunset until nightfall the next day) and a method of personal spiritual purification. In Kabbalistic teaching, the physical world and the body are seen as a “vessel” (Kli), and spiritual awareness as “light” (Or). For the vessel to receive new, subtler light, it must from time to time be emptied of what is superfluous.",
+      "deepDive": "The 16th-century Kabbalists of Safed (including Isaac Luria and his disciples) emphasized that fasting is not self-punishment but a conscious redirection of energy. By starting the fast in the evening before sunset and ending it the following evening, a person lives through a full day-and-night cycle — both night-time sleep and an active day — free from the cares of cooking and consuming.",
+      "secret": "The Kabbalists also practiced a lesser-known method — Ta'anit Dibur, the fast of speech (keeping silent for one or more days, often combined with a food fast). It was taught that idle chatter and judging others waste as much life energy as heavy overeating. A full 25-hour fast was likened to “the state of the angels”: for one day and night, a person rises above the body’s automatic demands and experiences pure presence.",
+      "quote": "“Before pouring new wine, empty and rinse the vessel; new light is born only in open space.”",
+      "science": "Regular 24–25-hour breaks from food give the pancreas, liver and intestinal lining a full rest, stimulating the regenerative capacity of intestinal stem cells.",
+      "practicalSteps": [
+        "Try the “sunset to sunset” 24-hour format — psychologically it is far easier than fasting from one morning to the next.",
+        "Add an element of Ta'anit Dibur: devote at least half the day to mindful silence and inner gratitude.",
+        "Before a 24–25h cycle, eat a calm evening meal rich in fiber and water, without overly salty foods."
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "ziemelamerikas-viziju-meklejumi",
+      "era": "Ancient tradition",
+      "region": "North America",
+      "duration": "48–72+ hours in nature",
+      "focus": "Connection with nature & HGH renewal",
+      "relatedPracticeId": "prakse-8",
+      "title": "Native American Vision Quest (Hanbleceya)",
+      "metaDesc": "Hanbleceya, the Vision Quest of Native American tradition: fasting in nature, vivid dreams, the sweat lodge ritual and a 72-hour immune system reset.",
+      "intro": "Among the Lakota and other Native peoples of North America, one of the most sacred rites of passage was Hanbleceya (“Crying for a Vision”). At major turning points in life, after careful preparation with the community’s elders, a person went alone to a remote place in nature for several days, spending the time in complete presence with the wind, the night stars, the sun and the earth.",
+      "deepDive": "Traditionally, Hanbleceya never took place in isolation or on impulse: it was preceded and followed by an Inipi (purifying sweat lodge) ceremony and a conversation with an experienced guide. The silence of nature, free of city noise and artificial light, allowed the nervous system to synchronize fully with the earth’s natural rhythms.",
+      "secret": "In the traditional understanding, a 3-day fast in nature breaks down the usual “everyday protective shell.” On the first day, the mind struggles with boredom and restlessness; on the second, it grows tired of its own inner dialogue; on the third, an unusual sensory clarity sets in, in which a person notices subtle nuances in nature and in dreams and sees their life priorities clearly. On returning, the first thing taken was always pure water and a light broth or berry infusion.",
+      "quote": "“Only when you hold nothing superfluous in your hands or your belly can the earth and sky show you your true path.”",
+      "science": "A 72-hour water fast activates deep cellular protection and renewal mechanisms — noradrenaline rises (sharp alertness), growth hormone (HGH) secretion increases to protect muscle, and the renewal of white blood cells and other immune cells begins (research by Prof. Valter Longo).",
+      "practicalSteps": [
+        "Spend a fasting day in nature — in a forest, by the sea or in the quiet countryside, without headphones or screens.",
+        "Undertake longer water fasts (48–72h) only with proper water and electrolyte intake and on a free weekend.",
+        "Close the cycle with a gradual 24-hour refeeding plan, starting with warm broth."
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "senas-egiptes-eseni",
+      "era": "c. 500 BCE – 1st c.",
+      "region": "Egypt / Dead Sea",
+      "duration": "3 days a month",
+      "focus": "Monthly prevention & autophagy peak",
+      "relatedPracticeId": "prakse-2",
+      "title": "Ancient Egyptian and Essene (Dead Sea) Tradition",
+      "metaDesc": "The ancient Egyptian monthly 3-day cleanse described by Herodotus and the fasting practice of the Dead Sea Essenes for a reset of cellular metabolism.",
+      "intro": "As early as the 5th century BCE, the Greek historian Herodotus wrote that the Egyptians were among the healthiest people of the ancient world because for three days every month they deliberately cleansed themselves and abstained from heavy food, believing that most ailments arise from excess in the diet. A similar discipline was later kept by the Essene community by the Dead Sea, who regarded pure water, sunlight and breath as the basic elements of life.",
+      "deepDive": "Archaeological evidence and ancient authors (Philo of Alexandria and Flavius Josephus) describe the Essenes as a remarkably long-lived community whose daily life rested on strict moderation, early-morning silence, cold-water washing rituals and simple, natural food without overeating.",
+      "secret": "Before important studies and initiations, Egyptian temple teachers gradually eliminated heavy food, keeping to pure water, vegetables and silence. They taught that the human body is a “temple of light,” which excessive craving makes heavy and opaque. The Essenes, in turn, emphasized a simple law of nature: when the body is overburdened, stop giving it new work and let life’s inner wisdom clean the house.",
+      "quote": "“Man lives on one quarter of what he eats; on the other three quarters live his doctors.” (Ancient Egyptian aphorism)",
+      "science": "Regular, gentle cleansing cycles once a month or once a quarter combine deep autophagy activation with full depletion of liver glycogen, lower triglyceride levels and restored efficiency of cellular mitochondria.",
+      "practicalSteps": [
+        "Apply the “quarter principle” in daily life too: stop eating when you feel about 80% full, not heavy.",
+        "Once a month or at each change of season, plan a 24–36h cycle of water and rest (or, for experienced fasters, a 3-day water fast).",
+        "Start the morning with a refreshing splash of cold water and 5 minutes of calm breathing by an open window."
+      ]
+    }
+  ],
+  "practicesMeta": {
+    "title": "8 Spiritual Practices & Breathing Timer (Tummo, 4-7-8)",
+    "metaDesc": "Try 8 ancient spiritual practices and 24 techniques: the Neutral Observer, Tummo breathing, box breathing, lucid dreaming (Milam), Mauna, Trataka and Misogi.",
+    "eyebrow": "✦ 8 practices • 24 step-by-step techniques",
+    "h1": "Spiritual Practices & Breathing Timer",
+    "lead": "Fasting frees up a huge amount of energy that the body normally spends on digestion. These 8 time-tested practices help you channel that freed energy into calm, warmth and clear awareness.",
+    "timerHeading": "Built-in Neon Breathing & Meditation Timer",
+    "timerModes": [
+      ["box", "Box breathing (4-4-4-4) — for stress relief"],
+      ["p478", "Pranayama (4-7-8) — for evening calm and sleep"],
+      ["nadi", "Nadi calming (4-8-8) — for deep balance"],
+      ["tummo", "Gentle Tummo rhythm — for inner warmth"],
+      ["free", "Free meditation / Trataka rhythm (6s / 6s)"]
+    ],
+    "startBtn": "▶ Start",
+    "stopBtn": "■ Stop",
+    "launchBtn": "▶ Open in timer",
+    "practiceBadge": "Practice",
+    "secretLabel": "◈ Secret knowledge:",
+    "techHeading": "3 step-by-step techniques:",
+    "synergyLabel": "🔥 Synergy with fasting:"
+  },
+  "practices": [
+    {
+      "num": 1,
+      "id": "prakse-1",
+      "mode": "free",
+      "title": "The Neutral Observer (Advaita / Dzogchen)",
+      "intro": "The skill of not identifying with your thoughts, emotions and bodily impulses, but resting in pure, calm awareness (Rigpa or Sakshi) that simply observes everything.",
+      "secret": "Advaita and Dzogchen teach that thoughts are not your enemy — the only problem is “sticking” to them. A thought about food, a fear or a flash of irritation is like a cloud drifting across a clear sky. You are not the cloud; you are the sky. The less you fight the clouds, the sooner they dissolve on their own.",
+      "techs": [
+        ["“Who is observing right now?” (Atma Vichara)", "Sit upright and close your eyes. Whenever a thought arises, don’t react to it; instead, quietly ask: “To whom did this thought appear? Who is seeing it right now?” Return your attention to the silent observer itself for 5–10 minutes."],
+        ["Labeling impulses without judgment", "Observe your body like a scientist looking on from the outside. When a wave of hunger or restlessness arises, name it in one word — “belly sensation,” “thought,” “sound” — without “good” or “bad.” Watch how the sensation passes within 60–90 seconds."],
+        ["Open gaze practice (Dzogchen Trekchö)", "Look ahead without focusing on any particular object, as if gazing into a vast sky. Relax your eyes, jaw and shoulders. Let sounds and thoughts come and go without holding on to them."]
+      ],
+      "synergy": "Between hours 16 and 24 of a fast, the Neutral Observer is the most powerful tool against hunger waves. Once you realize that “I want to eat” is just a brief chemical signal (ghrelin), hunger loses its power over you."
+    },
+    {
+      "num": 2,
+      "id": "prakse-2",
+      "mode": "tummo",
+      "title": "Breath Alchemy & Tummo Breathing",
+      "intro": "Breathing is the only function of the autonomic nervous system that we can control consciously. By changing the rhythm of the breath, we directly shift our brain waves, our baseline stress and our inner warmth.",
+      "secret": "In Tibetan Tummo yoga (“Inner Fire”) and Indian pranayama, the breath is seen as a direct instrument for directing inner energy (Prana). Tummo masters kept their bodies warm in high-mountain caves by combining rhythmic breathing, gentle breath retention (Kumbhaka) and a vivid visualization of a flame four finger-widths below the navel.",
+      "techs": [
+        ["Box breathing (4-4-4-4)", "Inhale for 4 seconds, hold for 4 seconds, exhale for 4 seconds, then pause with empty lungs for 4 seconds. Repeat for 10 cycles. It calms stress in an instant and steadies the pulse."],
+        ["Deep nervous system calming (4-7-8 breathing / Nadi 4-8-8)", "Inhale through the nose for 4 seconds, hold for 7–8 seconds, then exhale slowly and quietly for 8 seconds. This activates the vagus nerve (Nervus vagus) and releases evening tension."],
+        ["Inner fire cycle (gentle Tummo)", "Take 20–25 deep, rhythmic breaths into the belly with a relaxed exhale. After the last inhale, comfortably hold your breath for 20–35 seconds while focusing on a warm light in the center of the belly below the navel, then exhale calmly. (Practice only while seated in a safe place — never in water or while driving.)"]
+      ],
+      "synergy": "Hands and feet often get cold during a fast. Three to five minutes of rhythmic breathing quickly warms the body, oxygenates the tissues and eases hunger tension."
+    },
+    {
+      "num": 3,
+      "id": "prakse-3",
+      "mode": "free",
+      "title": "Lucid Dreaming (Milam Dream Yoga)",
+      "intro": "In the Tibetan tradition, dream yoga is called Milam — the skill of waking up inside the dream itself and keeping clear awareness while the physical body rests.",
+      "secret": "The ancient teachers held that we spend a third of our lives asleep, and that the ability to stay clearly present in a dream opens a deep space for self-inquiry. Dream yoga asks: “If you cannot recognize the nature of a dream at night, how will you recognize the automatic projections of your own mind during the day?”",
+      "techs": [
+        ["Daytime reality check (the dream seed)", "Five to eight times a day, stop for 10 seconds, look at your palms or at some writing around you, and consciously ask: “Am I dreaming right now?”"],
+        ["Recording morning dreams without moving", "As soon as you wake up, don’t open your eyes or reach for your phone. Spend 60 seconds recalling the last images and feelings, then write down 3–5 keywords in your notes."],
+        ["Falling asleep with a clear intention (MILD / WBTB)", "Before falling asleep, fully relax your body and calmly set the intention: “Tonight, when I dream, I will remember that I am dreaming,” keeping your attention at the throat or between the eyebrows."]
+      ],
+      "synergy": "On the nights of a 24–48-hour fast, the body doesn’t spend resources on heavy night-time digestion, so REM dream phases become unusually vivid, structured and easy to remember — ideal conditions for lucid dreaming techniques."
+    },
+    {
+      "num": 4,
+      "id": "prakse-4",
+      "mode": "free",
+      "title": "Silence & Darkness Retreat (Mauna / Yangti)",
+      "intro": "Mauna (conscious silence) and Yangti (resting in complete darkness) are a fast of the senses and of information that restores an overloaded nervous system.",
+      "secret": "In Tibetan Dzogchen, the dark retreat practice (Yangti) was regarded as a method for perceiving inner peace and inner light. When the eyes are temporarily freed from all external stimulation by screens and light bulbs, melatonin production normalizes and attention naturally turns inward.",
+      "techs": [
+        ["Half-day Mauna (a fast from speech and screens)", "Choose 6–12 hours on a day off during which you don’t speak, read the news or use social media. Notice how, after 2–3 hours, the mind’s rush gives way to calm."],
+        ["Evening hour of darkness (Mini-Yangti)", "For 60 minutes before sleep, switch off all lamps and screens (or put on a soft blackout eye mask). Sit quietly and listen to your breath."],
+        ["Threefold silence (body — speech — mind)", "Sit motionless for 15 minutes (silence of the body), replace your inner monologue with the sensation of breathing (silence of speech) and let go of the urge to plan (silence of the mind)."]
+      ],
+      "synergy": "A food fast combined with digital and verbal silence offers double renewal: the easiest 24–36h fasting days are the ones in which no energy is spent on empty conversation and news feeds."
+    },
+    {
+      "num": 5,
+      "id": "prakse-5",
+      "mode": "nadi",
+      "title": "Sound & Vibration Practices (Nada Yoga)",
+      "intro": "Nada Yoga is the ancient practice of inner sound and resonance — using vocal vibration and deep listening to bring the nervous system into harmony.",
+      "secret": "Nada Yoga distinguishes between Ahata (external, produced sound) and Anahata (the inner vibration of silence). A low-frequency hum made with your own voice creates a gentle acoustic micro-massage of the chest, sinuses and skull, quickly easing muscle tension.",
+      "techs": [
+        ["Bhramari (“the humming bee”)", "Close your eyes, gently cover your ears, inhale deeply through the nose and, on a long, steady exhale, make a low “Mmmmmm...” hum. Repeat 7–10 times."],
+        ["Three-center resonance (A — U — M)", "On one long exhale, let the sound vibrate on three levels: “AAA” (in the belly), “UUU” (in the chest), “MMM” (in the forehead), then listen to the silence for 10 seconds."],
+        ["Listening to silence (Anahata)", "In a quiet room, spend 10 minutes listening attentively to the silence, without judging or analyzing the subtle sounds around you."]
+      ],
+      "synergy": "Studies show that Bhramari humming increases the release of endogenous nitric oxide (NO) in the nasal cavities up to 15-fold, widening blood vessels and helping to relieve the head tension common at the start of a fast."
+    },
+    {
+      "num": 6,
+      "id": "prakse-6",
+      "mode": "p478",
+      "title": "The Taoist Microcosmic Orbit",
+      "intro": "A classic attention and breathing practice from Taoist inner alchemy (Neidan) for distributing energy evenly throughout the body.",
+      "secret": "In Taoist practice, the main center of gravity and energy is the Lower Dantian (in the lower belly, below the navel). By gently pressing the tip of the tongue to the upper palate and guiding attention with the breath up along the spine and down the front of the body, mind and body become grounded.",
+      "techs": [
+        ["Warming the Dantian", "Place both palms on your belly below the navel. Breathe slowly into the diaphragm for 5 minutes, feeling physical warmth and calm beneath your hands."],
+        ["The tongue bridge and the attention loop", "Press the tip of your tongue to the palate just behind your teeth. On a slow inhale, guide your attention from the tailbone up the back to the crown of the head; on a slow exhale, guide it down to the belly (9–18 cycles)."],
+        ["The inner smile for the organs", "To finish, offer warm, grateful attention to your heart, lungs, liver, kidneys and digestive tract, releasing inner tension."]
+      ],
+      "synergy": "The Taoists always combined the Bigu fast with the Microcosmic Orbit — it relieves restlessness in the chest and turns the lightness of fasting into a stable, warm tone."
+    },
+    {
+      "num": 7,
+      "id": "prakse-7",
+      "mode": "box",
+      "title": "Trataka (Candle Flame Concentration)",
+      "intro": "Trataka (Sanskrit for “steady gaze”) is a classic Hatha Yoga method for training attention and cleansing the eyes by fixing the gaze on a candle flame.",
+      "secret": "The Hatha Yoga Pradipika notes that micro-movements of the eyes are directly linked to the inner flow of thoughts. When the gaze rests calmly on a living flame for 1–3 minutes, the chaotic jumping of thoughts settles naturally, and after closing the eyes the bright afterimage is observed (Antar Trataka).",
+      "techs": [
+        ["External Trataka (Bahir Trataka)", "Place a beeswax candle at eye level, 60–90 cm away, in a dark, draft-free room. Gaze calmly at the flame for 1–2 minutes without straining, until your eyes become slightly moist."],
+        ["Internal Trataka (Antar Trataka)", "Close your eyes and, with your inner gaze, watch the warm imprint of light between your eyebrows until it slowly fades. Repeat for 2–3 cycles."],
+        ["Warm palms (palming)", "Rub your palms together until warm and gently place them over your closed eyes for 60 seconds, fully relaxing the optic nerve."]
+      ],
+      "synergy": "Ten minutes of Trataka in the evening is the perfect replacement for a bright phone screen before bed; it calms the mind on a fasting evening and strengthens willpower."
+    },
+    {
+      "num": 8,
+      "id": "prakse-8",
+      "mode": "box",
+      "title": "Cold & Elemental Practice (Misogi)",
+      "intro": "In Japanese Shinto Misogi, as in Baltic and Nordic traditions of morning dew and cool water, cold is an instant ritual of presence and willpower training.",
+      "secret": "The key to Misogi is not freezing but managing the cold reflex of the first 15 seconds with a slow, calm exhale. If you keep your shoulders relaxed at that moment and breathe out slowly, your nervous system learns to stay calm under any stress.",
+      "techs": [
+        ["30-second morning contrast shower", "End a warm morning shower with 30–45 seconds of cool water, focusing only on a long, calm exhale."],
+        ["The facial diving reflex", "Splash or immerse your face in cool water for 10–15 seconds — this naturally stimulates the vagus nerve and instantly restores alertness."],
+        ["Barefoot morning grounding", "In summer and autumn, spend 3–5 minutes barefoot in the dew or in fresh air on your balcony, combined with 10 deep breaths."]
+      ],
+      "synergy": "Brief, moderate cold and moderate fasting both work through the principle of hormesis — they activate brown fat and naturally lift morning energy without caffeine."
+    }
+  ],
+  "ekadasi": {
+    "title": "Ekadashi Calendar 2027 — Dates & Moon Phases (Riga Time)",
+    "metaDesc": "Full Ekadashi calendar 2026–2027 (Riga time): exact 11th lunar days (Shukla and Krishna Ekadashi), meaning, preparation and how to break the fast (Parana).",
+    "eyebrow": "✦ Ekadashi calendar 2026–2027 (Riga time, EET/EEST)",
+    "h1": "Ekadashi Calendar and Moon Phases",
+    "lead": "Ekadashi (Sanskrit for “the eleventh”) is the 11th lunar day after the new moon (Shukla Ekadashi — waxing moon) and after the full moon (Krishna Ekadashi — waning moon). For thousands of years, these two days each month have been used for a 24–36-hour cleansing fast, silence and inner balance.",
+    "nextLabel": "Next Ekadashi:",
+    "icsBtn": "✦ Fast together — add to calendar (.ics)",
+    "icsTitle": "Ekadashi fast",
+    "icsNote": "Download a reminder for the next Ekadashi to your phone or computer calendar (Google, Apple, Outlook).",
+    "guideTitle": "How to Observe Ekadashi Fasting Correctly",
+    "guideCards": [
+      ["1. Preparation (Dashami — the 10th day)", "On the day before Ekadashi, it is best to eat simple, light plant-based food, drink plenty of pure water and avoid late, heavy dinners."],
+      ["2. Ekadashi day (3 levels to choose from)", "Traditionally, you choose one of 3 levels according to your experience and health: (a) abstaining from grains and legumes, (b) a 24–36h fast on pure water and herbal teas, or (c) the traditional Nirjala fast (for experienced fasters only)."],
+      ["3. Breaking the fast (Parana — morning of the 12th day)", "Break the fast the next morning (Dvadashi) after sunrise — first with a glass of warm water, then with fruit, steamed vegetables or a light porridge."]
+    ],
+    "tableTitle": "Ekadashi Dates 2027 (Riga Time, EET/EEST)",
+    "tableHeaders": ["Date", "Weekday", "Moon phase", "Breaking the fast (Parana)"],
+    "phaseShukla": "Shukla — waxing moon",
+    "phaseKrishna": "Krishna — waning moon",
+    "paranaFmt": "{0}, after sunrise ({1})",
+    "moonTitle": "New Moons and Full Moons 2027 (Riga Time, EET/EEST)",
+    "moonHeaders": ["Date", "Phase", "Exact time"],
+    "newMoon": "🌑 New moon",
+    "fullMoon": "🌕 Full moon",
+    "calcNote": "Dates are calculated astronomically for Riga, Latvia: Ekadashi is the day on which the 11th lunar day (tithi) is in effect at sunrise in Riga. Traditional Vaishnava calendars may occasionally differ by one day due to additional rules, and dates in other time zones can shift as well.",
+    "faqTitle": "Frequently Asked Questions About Ekadashi Fasting",
+    "faqs": [
+      ["How long does the Ekadashi fast last?", "The classic full cycle lasts roughly 32–36 hours — from sunset or the evening of the previous day (the 10th lunar day) until the morning of the 12th lunar day (Dvadashi) after sunrise. Beginners often start with a 24-hour cycle or a light grain-free day."],
+      ["What can you eat and drink on Ekadashi?", "On the water fast version, drink pure warm or room-temperature water and unsweetened herbal tea. On the lighter (Annakalpa) version, all grains, flours and legumes are traditionally excluded, while vegetables, fruit and nuts are allowed."],
+      ["Why do Ekadashi dates change every year?", "Ekadashi is calculated by the lunar (synodic) calendar — the 11th tithi after the new moon and the full moon — so in the solar calendar the dates shift every month, falling 14–15 days apart."],
+      ["What if I have a heavy workload on Ekadashi?", "Choose a calm regimen that suits you — for example, eating without grains and sweets, or a 16–24h water fast with enough water and electrolytes."]
+    ]
+  },
+  "glossaryMeta": {
+    "title": "Fasting & Spiritual Practice Glossary — 20 Terms",
+    "metaDesc": "A glossary of fasting and consciousness practices: Upavasa, Ekadashi, Agni, Bigu, Nyungne, Hesychia, autophagy, ketones, Rigpa, Tummo, Milam and Trataka.",
+    "eyebrow": "✦ 20 core concepts",
+    "h1": "Secret Glossary",
+    "lead": "Concepts from ancient Eastern and Western traditions and terms from modern physiology, explained in one place.",
+    "searchPlaceholder": "Search a term (e.g., Ekadashi, autophagy, Tummo, ketones)..."
+  },
+  "glossary": [
+    ["Upavasa (Sanskrit)", "“Dwelling near”; the Vedic name for fasting, whose aim is inner closeness to one’s true nature and peace, rather than merely the mechanical giving up of food."],
+    ["Ekadashi (Sanskrit)", "The 11th lunar day after the new moon and the full moon; two days a month considered in Indian tradition to be the most auspicious for fasting and purifying the mind."],
+    ["Agni (Sanskrit)", "In Ayurveda, the inner fire of digestion and transformation, which processes both food and sensory impressions; during a fast, it helps clear accumulated residues (Ama)."],
+    ["Bigu (Chinese)", "“Abstaining from the five grains”; a Taoist practice that combines giving up heavy starchy food with slow diaphragmatic breathing and Qi circulation."],
+    ["San Shi (Chinese)", "The “Three Worms” of Taoist inner alchemy; a symbolic name for the lower cravings and microbial imbalance that demand sugar and heavy grains."],
+    ["Nyungne / Nyung Ne (Tibetan)", "A two-day Tibetan Buddhist practice of purification and compassion that combines fasting with complete silence (Mauna) and meditation."],
+    ["Hesychia (Greek)", "Deep, watchful inner stillness and peace of heart, cultivated by the Christian Desert Fathers through moderate fasting combined with the discipline of attention (Nepsis)."],
+    ["Nafs (Arabic)", "In Sufism, the restless, impulsive ego and the drive of the passions, which mindful fasting helps to calm and balance."],
+    ["Khalwa / Halva (Arabic)", "A Sufi retreat practice of deliberate solitude, silence and minimal food, undertaken to uncover the inner clarity of the heart (Qalb)."],
+    ["Ta'anit (Hebrew)", "The practice of spiritual reckoning and fasting in Judaism; Ta'anit Dibur refers to a conscious fast of speech, or refraining from idle talk."],
+    ["Autophagy (Greek for “self-eating”)", "The cellular self-cleaning mechanism recognized by the 2016 Nobel Prize (Yoshinori Ohsumi), in which cells recycle damaged proteins and organelles into new material during a fast."],
+    ["Ketones", "Energy molecules (e.g., beta-hydroxybutyrate) that the liver produces from fatty acids once glycogen runs out, providing the brain with a steady fuel."],
+    ["Rigpa (Tibetan)", "Pure, unclouded awareness of presence — the state of the Neutral Observer in the Dzogchen tradition, free from the automatic judging of thoughts."],
+    ["Tummo (Tibetan)", "The “inner fire” practice, in which rhythmic breathing, breath retention and concentration on the center of the belly generate pronounced inner warmth and vitality."],
+    ["Milam (Tibetan)", "Tibetan dream yoga — attention training for maintaining clear awareness during the dream (REM) phase."],
+    ["Mauna (Sanskrit)", "The practice of conscious silence and freedom from information, which prevents energy being wasted on needless talk and calms the nervous system."],
+    ["Yangti (Tibetan)", "Meditative rest in complete darkness, which removes external visual overload and restores the natural rhythm of sleep and attention."],
+    ["Nada (Sanskrit)", "Sound and vibration; Nada Yoga uses vocal resonance (e.g., Bhramari) and listening to silence to restore inner balance."],
+    ["Dantian (Chinese)", "The “elixir field”; in Taoist practice, the main center of physical balance and breath awareness, located in the lower belly below the navel."],
+    ["Trataka (Sanskrit)", "Steady, calm concentration of the gaze on a single point (most often a beeswax candle flame), which stops the eyes’ micro-movements and quiets the flow of thoughts."]
+  ],
+  "experiences": {
+    "title": "Water Fasting Experiences and Answers to Your Questions",
+    "metaDesc": "Readers share their 24-hour and 3-day water fast experiences, the Ekadashi rhythm and Mauna silence, plus answers to the most common practical questions.",
+    "eyebrow": "✦ Community experience archive",
+    "h1": "Fasting Experiences, Questions & Community",
+    "lead": "Real observations on 24h and 36h Ekadashi cycles, 3-day water fasts, breathing techniques and calm refeeding after a fast.",
+    "formTitle": "Share Your Experience or Question",
+    "formNote": "Your entry will be saved instantly and shown in this browser; experiences compiled by the editors can be read below.",
+    "authorLabel": "Name or initials",
+    "authorPh": "E.g., Laura K.",
+    "typeLabel": "Type and length of practice",
+    "types": ["Water fast • 24 hours", "Water fast • 36 hours (Ekadashi)", "Water fast • 3 days (72h)", "Day of silence (Mauna) + fast", "[?] Question for the editors"],
+    "textLabel": "Your experience and key takeaways",
+    "textPh": "What helped you most? How did breaking the fast go?",
+    "submitBtn": "Add entry",
+    "tgBadge": "Online community",
+    "tgTitle": "Telegram Community Channel",
+    "tgDesc": "Get reminders the day before each Ekadashi, read short tips on breathing and breaking a fast, and fast together with like-minded people.",
+    "tgBtn": "Open Telegram channel",
+    "curatedTitle": "Typical Scenarios and Editors’ Answers",
+    "curatedNote": "These illustrative examples are compiled from the most common fasting experiences and questions; they are not testimonials from specific individuals.",
+    "userTitle": "Your Entries on This Device",
+    "curated": [
+      ["Illustrative example #1", "Water fast • 36h (Ekadashi)", "For the first time, I completed a full 36-hour Ekadashi cycle, from one evening to the morning two days later. The hardest moment came around hour 18, at my usual lunchtime — after a glass of warm water with a pinch of Himalayan salt and 10 rounds of box breathing, the hunger passed within 15 minutes. On the second morning I woke up without an alarm and with a surprisingly clear head."],
+      ["Illustrative example #2", "Water fast • 3 days (72h)", "I prepared three days in advance by cutting out coffee, bread and sweets (following the Bigu principle). Thanks to that, my 3-day water fast went by without a single headache! On the third day I felt a very deep calm during a walk in the forest. I broke the fast with warm vegetable broth and steamed pumpkin."],
+      ["Illustrative example #3", "24h fast + Mauna and Trataka", "I combined a Sunday 24-hour fast with my phone switched off and an evening Trataka candle meditation. I realized how often in everyday life I eat not out of hunger but out of tiredness and information overload."],
+      ["✓ Answered • Question", "Why do my hands and feet get cold during a fast?", "This is a completely natural physiological process: as insulin falls and the body conserves heat, the peripheral blood vessels narrow slightly. Warm water (not cold!), an active walk, warm socks and 3–5 minutes of gentle diaphragmatic or Tummo breathing help a lot."],
+      ["✓ Answered • Question", "Can I drink coffee during a water fast?", "For the sake of true cellular rest, your circadian rhythm and a calm nervous system, it is best to stick to pure warm water and mild caffeine-free herbal tea on fasting days, since caffeine on an empty stomach can sharply raise cortisol and irritate the stomach lining."]
+    ]
+  },
+  "course": {
+    "title": "Mindful Fasting Course — A 6-Module Program",
+    "metaDesc": "A structured 6-module mindful fasting program: preparation, electrolytes during fasting, breathing techniques, the Ekadashi rhythm and safe 24h–72h refeeding.",
+    "eyebrow": "✦ A structured 6-module educational program",
+    "h1": "✦ Mindful Fasting and Inner Calm Course",
+    "lead": "A practical, step-by-step program for people who want to learn 24h–72h water fasting and the Ekadashi rhythm calmly and safely, with a clear understanding of the body’s physiology and of attention practices.",
+    "benefitsTitle": "What You Will Learn in This Program",
+    "benefits": [
+      ["Preparation without stress", "How to adjust your diet in the 3 days before a fast to avoid caffeine and sugar withdrawal headaches."],
+      ["Managing hunger waves", "Practical breathing and Neutral Observer protocols that neutralize ghrelin waves within 15 minutes."],
+      ["Electrolyte and water balance", "Clear ratios for different fasting lengths to keep your energy and heart rhythm comfortable."],
+      ["Deeper sleep and better dreams", "Evening darkness (Mini-Yangti) and Trataka rituals for restful sleep on fasting nights."],
+      ["A safe refeeding plan", "An hour-by-hour menu for breaking the fast that protects your digestion and locks in the benefits."],
+      ["A long-term Ekadashi system", "How to make two light cleansing days a month a natural and enjoyable part of your lifestyle."]
+    ],
+    "tiers": [
+      ["Starter", "€29", "Core modules 1–2, a checklist for your first 24h–36h fast and an electrolyte guide in PDF format."],
+      ["Full Course • Most popular", "€69", "All 6 video and text modules, guided audio breathing practices and the complete 24h/72h refeeding PDF guide."],
+      ["Personal Support", "€149", "The full 6-module program + a personal Q&A session to build your own monthly rhythm."]
+    ],
+    "modulesTitle": "The 6-Module Curriculum",
+    "modules": [
+      ["Module 1: Preparation, contraindications and fundamentals", "Who fasting is suitable for and when to avoid it; metabolic flexibility, a gentle 3-day entry without carbohydrate shock and preparing your home environment."],
+      ["Module 2: The physiology of ghrelin and the Neutral Observer", "Why hunger doesn’t keep rising endlessly but comes in waves; practical impulse labeling and calming your inner dialogue."],
+      ["Module 3: Breath alchemy, warmth and energy", "Box breathing, the 4-7-8 evening protocol, Bhramari resonance and a safe, gentle Tummo cycle against feeling cold."],
+      ["Module 4: Information fasting (Mauna), sleep and dreams", "How to combine a break from food with a break from screens and use the night-time clarity of fasting for self-reflection."],
+      ["Module 5: Ekadashi and the seasonal rhythm of the year", "Planning fortnightly and quarterly cycles around your workload, physical activity and the seasons."],
+      ["Module 6: The golden rule — breaking the fast safely (refeeding)", "Gradually reawakening your digestive enzymes, mistakes to avoid and a 24-hour restorative menu."]
+    ],
+    "faqTitle": "Frequently Asked Questions About the Course",
+    "faqs": [
+      ["Is the program suitable for complete beginners?", "Yes. The first module starts with a gentle 14–16-hour overnight break and a 24-hour cycle, explaining every sensation step by step."],
+      ["Is this course a medical treatment?", "No. The course is a cultural-history and self-education program for healthy adults. If you have any chronic condition or take medication, you must consult your doctor."],
+      ["How do I sign up for the next group and get the free checklist?", "Fill in the application form alongside — you will be added to the priority list and receive an invitation as soon as registration opens."]
+    ],
+    "formTitle": "Join the Priority List",
+    "formSub": "Fill in the form — your email client will open with a prepared application to the editors. You’ll receive a notification when the course opens, plus the “First 24h/36h Fast Checklist.”",
+    "mailSubject": "Application: Mindful Fasting Course",
+    "nameLabel": "Name",
+    "emailLabel": "Email address",
+    "planLabel": "Format you’re interested in",
+    "planOpts": ["Starter (€29)", "Full Course (€69)", "Personal Support (€149)"],
+    "qLabel": "Your question or experience level (optional)",
+    "submitBtn": "Sign up for updates"
+  },
+  "shop": {
+    "title": "Practice Supplies and Guides",
+    "soonLabel": "Coming soon",
+    "metaDesc": "Curated digital PDF guides to water fasting and refeeding, audio meditations, beeswax candles for Trataka practice and clean, sugar-free electrolyte blends.",
+    "eyebrow": "✦ Curated resources for a calm practice",
+    "h1": "Catalog of Guides and Ritual Supplies",
+    "lead": "Carefully selected digital materials and natural everyday practice items that help you maintain calm, warmth and order on fasting and meditation days.",
+    "items": [
+      ["Digital PDF", "24h/36h Fasting & Refeeding Guide", "A printable hourly plan, an electrolyte chart and a detailed 24-hour menu for breaking the fast.", "€9"],
+      ["Audio set", "Neutral Observer & Breath Meditations", "3 high-quality guided audio recordings in Latvian (10, 15 and 20 minutes).", "€14"],
+      ["Natural handmade", "100% Beeswax Candles for Trataka Practice", "A set of 6 pure Latvian beeswax candles with a calm, steady, smokeless flame.", "€12"],
+      ["Minerals", "Unrefined Salt & Clean Sugar-Free Electrolytes", "A balanced blend of sodium, potassium and magnesium, free of sweeteners and dyes, for water fasting days.", "€16"],
+      ["Digital PDF", "Milam Dream & Silence Journal", "A structured 60-day notebook for recording morning dream keywords, Ekadashi cycles and insights.", "€7"],
+      ["Daily ritual", "Borosilicate Glass Water Bottle (1 L)", "A heat-resistant clear glass bottle for warm water and herbal infusions, with a protective sleeve.", "€24"]
+    ]
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy and Cookie Policy",
+      "metaDesc": "Our privacy policy: GDPR data protection principles, how we use localStorage and information about Google AdSense cookies on the A Little More Light website.",
+      "h1": "Privacy and Cookie Policy",
+      "sections": [
+        ["1. General provisions", "The website “A Little More Light” respects the privacy of every visitor and processes data in accordance with the European Union’s General Data Protection Regulation (GDPR). Most of the interactive tools (the fasting timer, the breathing timer, the color mode and personal notes) run locally in your browser (localStorage) without sending this data to external servers."],
+        ["2. Cookies and Google AdSense ads", "To maintain the website and keep its content free, Google AdSense ads may be shown in certain informational sections (articles and the calendar) after you have given your explicit consent. Third-party vendors, including Google, use cookies (such as the DoubleClick DART cookie) to serve ads based on a user’s previous visits to this or other websites."],
+        ["3. Google Consent Mode v2 and your right to opt out", "Advertising cookies and personalization are activated only after you make your choice in Google’s certified consent management platform (CMP) window, which complies with the IAB TCF v2.2 and Google Consent Mode v2 requirements. You can change your choice at any time by clicking “Cookie Settings” in the page footer, or opt out of personalized advertising on Google’s “My Ad Center” page (https://myadcenter.google.com)."],
+        ["4. Information submitted by users and your rights", "If you voluntarily enter your email address to receive updates or to contact the editors, the data is used only to provide the requested response and is never sold or passed on to third parties. You have the right to request the correction or complete deletion of your data by writing to the editorial email address."]
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use and Health Disclaimer",
+      "metaDesc": "Terms of use for the A Little More Light website: the educational and cultural-history nature of our content and an important health and safety disclaimer.",
+      "h1": "Terms of Use and Health Disclaimer",
+      "sections": [
+        ["1. Educational and cultural-history purpose", "All content published on the website “A Little More Light” — including articles on world cultural traditions, breathing practices, calculators and timers — is provided solely for general informational, cultural-history and self-education purposes."],
+        ["2. Non-medical disclaimer (YMYL)", "The authors and maintainers of this website do not provide medical services, make diagnoses or prescribe treatment. No information on this website should be regarded as a substitute for consultation with a physician. Always consult your family doctor or a qualified healthcare professional before starting any fasting regimen, dietary change or breathing practice."],
+        ["3. Contraindications", "Fasting is not suitable and must not be practiced during pregnancy and breastfeeding, by children and adolescents, by people with eating disorders (or a history of them), type 1 diabetes, low body weight, or serious heart, liver or kidney disease, or while taking prescription medication without direct medical supervision."],
+        ["4. Copyright", "The website’s texts, structure and design elements are protected by copyright. When quoting our materials, please include an active hyperlink to the original source."]
+      ]
+    },
+    "about": {
+      "title": "About the Project and Our Editorial Methodology",
+      "metaDesc": "Learn about A Little More Light, a cultural-history and educational project: research into ancient fasting traditions, scientific sources and a trilingual archive.",
+      "h1": "About the Project “A Little More Light”",
+      "sections": [
+        ["Our mission", "“A Little More Light” (Nedaudz vairāk gaismas • Немного больше света) is a trilingual digital knowledge archive and practical toolkit that brings together the experience of the world’s ancient cultures with a clear, rational, modern view of attention hygiene, breathing and periodic abstinence."],
+        ["Editorial approach and sources (E-E-A-T)", "Our articles rest on two pillars: (1) classical cultural and philosophical primary sources (Ayurvedic treatises, ancient Greek philosophy, the Philokalia, Taoist and Tibetan texts) and (2) modern peer-reviewed physiological research on cellular autophagy, circadian rhythms and the regulation of the autonomic nervous system. We consistently reject fanaticism, extremes and unfounded medical claims."],
+        ["Why three languages?", "The project was created in Latvia with special care for high-quality content in Latvian, while also providing complete English and Russian versions for international readers."]
+      ]
+    },
+    "contact": {
+      "title": "Contact Us and Reach the Editors",
+      "metaDesc": "Get in touch with the editors of A Little More Light: questions about fasting and practices, suggestions for new content, corrections and collaboration ideas.",
+      "h1": "Contact Us",
+      "lead": "We’d love to hear your questions, corrections, personal stories and collaboration proposals.",
+      "emailLabel": "Editorial email:",
+      "hoursLabel": "Response time: within 24–48 hours on business days.",
+      "formTitle": "Send a Message",
+      "nameField": "Your name",
+      "emailField": "Your email",
+      "msgField": "Message",
+      "sendBtn": "Send message",
+      "mailSubject": "Message from the A Little More Light website"
+    }
+  }
+}
